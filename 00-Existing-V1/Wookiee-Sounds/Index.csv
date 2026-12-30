@@ -1,0 +1,13 @@
+Emotion,Preview start (s),Duration (s),Opening texture,Closing texture,Crossfade center (s)
+01_Affectionate,0.0,3.43,Bear-cub,Seal,1.85
+02_Content,3.93,2.85,Walrus-groan,Bear-cub,1.71
+03_Questioning,7.28,2.63,Bear,Sea-lion,1.18
+04_Agreeing,10.41,2.59,Walrus-groan,Bear,1.37
+05_Excited,13.5,2.86,Badger-chatter,Sea-lion,1.77
+06_Annoyed,16.86,3.0,Bear,Badger-snarl,1.44
+07_Hurt,20.36,1.68,Badger-snarl,Seal,0.79
+08_Grieving,22.54,4.27,Walrus-groan,Walrus-keen,1.41
+09_Warning,27.31,2.78,Bear,Tiger,1.2
+10_Alarmed,30.59,1.32,Sea-lion,Badger-snarl,0.59
+11_Angry,32.41,3.83,Tiger,Lion,1.38
+12_Triumphant,36.74,3.39,Lion,Sea-lion,2.1

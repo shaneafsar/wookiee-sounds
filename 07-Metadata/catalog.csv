@@ -1,0 +1,323 @@
+emotion,variation,file,duration,sources,pitch_semitones,peak_dbfs,sha256
+Affectionate,1,04-Final-Vocalizations/Affectionate/Affectionate-01.wav,1.87,Bear-cub+Seal+Walrus-groan,-3.2,-1.5,c349242abd3982d3
+Affectionate,2,04-Final-Vocalizations/Affectionate/Affectionate-02.wav,2.6,Bear-cub+Seal+Walrus-groan,-2,-1.5,9eb1e50ebbaa3239
+Affectionate,3,04-Final-Vocalizations/Affectionate/Affectionate-03.wav,3.51,Bear-cub+Seal+Walrus-groan,-1.0,-1.5,feabb889bc301746
+Content,1,04-Final-Vocalizations/Content/Content-01.wav,1.73,Walrus-groan+Bear-cub+Bear,-4.2,-1.7,1c47d4fd06f284b8
+Content,2,04-Final-Vocalizations/Content/Content-02.wav,2.4,Walrus-groan+Bear-cub+Bear,-3,-1.7,a95138ff4b94b580
+Content,3,04-Final-Vocalizations/Content/Content-03.wav,3.24,Walrus-groan+Bear-cub+Bear,-2.0,-1.7,482035df1d3f0ae5
+Greeting,1,04-Final-Vocalizations/Greeting/Greeting-01.wav,1.15,Bear+Sea-lion+Bear-cub,-1.2,-1.3,a9f99cd9ad4237c0
+Greeting,2,04-Final-Vocalizations/Greeting/Greeting-02.wav,1.6,Bear+Sea-lion+Bear-cub,0,-1.3,9e5d6c5ac67fd0e5
+Greeting,3,04-Final-Vocalizations/Greeting/Greeting-03.wav,3.53,Bear+Sea-lion+Bear-cub,1.0,-1.3,376487eaaed6ee03
+Questioning,1,04-Final-Vocalizations/Questioning/Questioning-01.wav,1.44,Bear+Sea-lion+Seal,0.8,-1.2,71884fe3777eab18
+Questioning,2,04-Final-Vocalizations/Questioning/Questioning-02.wav,2.0,Bear+Sea-lion+Seal,2,-1.2,c0bfccf3d26b0d6e
+Questioning,3,04-Final-Vocalizations/Questioning/Questioning-03.wav,4.37,Bear+Sea-lion+Seal,3.0,-1.2,5ccb6f0f3c7ed206
+Conversational,1,04-Final-Vocalizations/Conversational/Conversational-01.wav,2.45,Bear+Seal+Sea-lion,-2.2,-1.5,1bb1228120a3f63a
+Conversational,2,04-Final-Vocalizations/Conversational/Conversational-02.wav,3.4,Bear+Seal+Sea-lion,-1,-1.5,b514ae447183b91c
+Conversational,3,04-Final-Vocalizations/Conversational/Conversational-03.wav,7.29,Bear+Seal+Sea-lion,0.0,-1.5,b6f29ea056e52ec1
+Agreeing,1,04-Final-Vocalizations/Agreeing/Agreeing-01.wav,1.3,Walrus-groan+Bear+Seal,-3.2,-1.6,e136c77b5c5ef32e
+Agreeing,2,04-Final-Vocalizations/Agreeing/Agreeing-02.wav,1.8,Walrus-groan+Bear+Seal,-2,-1.6,72c463e5fac6b135
+Agreeing,3,04-Final-Vocalizations/Agreeing/Agreeing-03.wav,3.95,Walrus-groan+Bear+Seal,-1.0,-1.6,6e91fca6364f3f23
+Disagreeing,1,04-Final-Vocalizations/Disagreeing/Disagreeing-01.wav,1.37,Bear+Badger-snarl+Walrus-groan,-0.19999999999999996,-1.4,5507231b0943ff76
+Disagreeing,2,04-Final-Vocalizations/Disagreeing/Disagreeing-02.wav,1.9,Bear+Badger-snarl+Walrus-groan,1,-1.4,cb66f176e4ffbc61
+Disagreeing,3,04-Final-Vocalizations/Disagreeing/Disagreeing-03.wav,2.56,Bear+Badger-snarl+Walrus-groan,2.0,-1.4,00dd09201b6b07dd
+Confused,1,04-Final-Vocalizations/Confused/Confused-01.wav,1.44,Seal+Sea-lion+Bear-cub,1.8,-1.3,224c79122a91a640
+Confused,2,04-Final-Vocalizations/Confused/Confused-02.wav,2.0,Seal+Sea-lion+Bear-cub,3,-1.3,1772978b834da7eb
+Confused,3,04-Final-Vocalizations/Confused/Confused-03.wav,2.7,Seal+Sea-lion+Bear-cub,4.0,-1.3,ab4e98ac042f0a37
+Amused,1,04-Final-Vocalizations/Amused/Amused-01.wav,1.22,Badger-chatter+Sea-lion+Bear-cub,0.8,-1.1,0f2ceca5e8778be8
+Amused,2,04-Final-Vocalizations/Amused/Amused-02.wav,1.7,Badger-chatter+Sea-lion+Bear-cub,2,-1.1,76fb1dbaf9bdd3e0
+Amused,3,04-Final-Vocalizations/Amused/Amused-03.wav,2.29,Badger-chatter+Sea-lion+Bear-cub,3.0,-1.1,15a8c8ea1cfad723
+Laughing,1,04-Final-Vocalizations/Laughing/Laughing-01.wav,1.58,Badger-chatter+Sea-lion+Seal,-0.19999999999999996,-0.9,1d2462058c334023
+Laughing,2,04-Final-Vocalizations/Laughing/Laughing-02.wav,2.2,Badger-chatter+Sea-lion+Seal,1,-0.9,25c3126809b6c927
+Laughing,3,04-Final-Vocalizations/Laughing/Laughing-03.wav,2.97,Badger-chatter+Sea-lion+Seal,2.0,-0.9,e5b0ae8288d48de4
+Excited,1,04-Final-Vocalizations/Excited/Excited-01.wav,1.58,Badger-chatter+Sea-lion+Bear-cub,1.8,-0.9,b246f584546644f1
+Excited,2,04-Final-Vocalizations/Excited/Excited-02.wav,2.2,Badger-chatter+Sea-lion+Bear-cub,3,-0.9,71387b5115342c1f
+Excited,3,04-Final-Vocalizations/Excited/Excited-03.wav,2.97,Badger-chatter+Sea-lion+Bear-cub,4.0,-0.9,97de58dcab734f84
+Surprised,1,04-Final-Vocalizations/Surprised/Surprised-01.wav,0.86,Sea-lion+Badger-chatter+Seal,2.8,-0.9,116c0cc58014d888
+Surprised,2,04-Final-Vocalizations/Surprised/Surprised-02.wav,1.2,Sea-lion+Badger-chatter+Seal,4,-0.9,320cadf0a71780dc
+Surprised,3,04-Final-Vocalizations/Surprised/Surprised-03.wav,1.62,Sea-lion+Badger-chatter+Seal,5.0,-0.9,74d206eba2de0df2
+Annoyed,1,04-Final-Vocalizations/Annoyed/Annoyed-01.wav,1.44,Bear+Badger-snarl+Tiger,-1.2,-1.2,090160b3be74f97b
+Annoyed,2,04-Final-Vocalizations/Annoyed/Annoyed-02.wav,2.0,Bear+Badger-snarl+Tiger,0,-1.2,5deb24ec34490dbd
+Annoyed,3,04-Final-Vocalizations/Annoyed/Annoyed-03.wav,2.7,Bear+Badger-snarl+Tiger,1.0,-1.2,3bbcb8beb1b8f1a0
+Frustrated,1,04-Final-Vocalizations/Frustrated/Frustrated-01.wav,1.73,Badger-snarl+Bear+Lion,-0.19999999999999996,-1.0,c23c12d29f9e8331
+Frustrated,2,04-Final-Vocalizations/Frustrated/Frustrated-02.wav,2.4,Badger-snarl+Bear+Lion,1,-1.0,58172664e488ee20
+Frustrated,3,04-Final-Vocalizations/Frustrated/Frustrated-03.wav,3.24,Badger-snarl+Bear+Lion,2.0,-1.0,9de08723fc5dff85
+Warning,1,04-Final-Vocalizations/Warning/Warning-01.wav,1.58,Bear+Tiger+Lion,-2.2,-0.9,b9c89346a0e74618
+Warning,2,04-Final-Vocalizations/Warning/Warning-02.wav,2.2,Bear+Tiger+Lion,-1,-0.9,d4032c4f683fa202
+Warning,3,04-Final-Vocalizations/Warning/Warning-03.wav,2.97,Bear+Tiger+Lion,0.0,-0.9,4a97db9cd203d26a
+Angry,1,04-Final-Vocalizations/Angry/Angry-01.wav,2.02,Tiger+Lion+Bear,-1.2,-0.9,d04e1fad68d78674
+Angry,2,04-Final-Vocalizations/Angry/Angry-02.wav,2.8,Tiger+Lion+Bear,0,-0.9,c43b9b5d94ba4de8
+Angry,3,04-Final-Vocalizations/Angry/Angry-03.wav,3.78,Tiger+Lion+Bear,1.0,-0.9,9f607835fc8a6f48
+Battle-cry,1,04-Final-Vocalizations/Battle-cry/Battle-cry-01.wav,2.3,Lion+Tiger+Bear,-0.19999999999999996,-0.9,99f32d612247ed15
+Battle-cry,2,04-Final-Vocalizations/Battle-cry/Battle-cry-02.wav,3.2,Lion+Tiger+Bear,1,-0.9,af788804000986ad
+Battle-cry,3,04-Final-Vocalizations/Battle-cry/Battle-cry-03.wav,4.32,Lion+Tiger+Bear,2.0,-0.9,19eb0723fa3537cc
+Triumphant,1,04-Final-Vocalizations/Triumphant/Triumphant-01.wav,2.16,Lion+Sea-lion+Tiger,0.8,-0.9,9cdaeb6a81182c49
+Triumphant,2,04-Final-Vocalizations/Triumphant/Triumphant-02.wav,3.0,Lion+Sea-lion+Tiger,2,-0.9,865348aa483b9456
+Triumphant,3,04-Final-Vocalizations/Triumphant/Triumphant-03.wav,4.05,Lion+Sea-lion+Tiger,3.0,-0.9,588051216327370a
+Hurt,1,04-Final-Vocalizations/Hurt/Hurt-01.wav,1.15,Badger-snarl+Seal+Walrus-keen,0.8,-1.3,82fe0d0df045c2d6
+Hurt,2,04-Final-Vocalizations/Hurt/Hurt-02.wav,1.6,Badger-snarl+Seal+Walrus-keen,2,-1.3,5316bb0da8ebaffb
+Hurt,3,04-Final-Vocalizations/Hurt/Hurt-03.wav,2.16,Badger-snarl+Seal+Walrus-keen,3.0,-1.3,e7297286bb6deef0
+Sad,1,04-Final-Vocalizations/Sad/Sad-01.wav,2.02,Walrus-keen+Walrus-groan+Seal,-4.2,-1.6,3472de4f9456b83c
+Sad,2,04-Final-Vocalizations/Sad/Sad-02.wav,2.8,Walrus-keen+Walrus-groan+Seal,-3,-1.6,46d767523c02bb9e
+Sad,3,04-Final-Vocalizations/Sad/Sad-03.wav,3.78,Walrus-keen+Walrus-groan+Seal,-2.0,-1.6,14390af3b46ed474
+Grieving,1,04-Final-Vocalizations/Grieving/Grieving-01.wav,2.88,Walrus-groan+Walrus-keen+Bear-cub,-5.2,-1.5,2b1439ae90a68b90
+Grieving,2,04-Final-Vocalizations/Grieving/Grieving-02.wav,4.0,Walrus-groan+Walrus-keen+Bear-cub,-4,-1.5,fac42b75f574138e
+Grieving,3,04-Final-Vocalizations/Grieving/Grieving-03.wav,5.4,Walrus-groan+Walrus-keen+Bear-cub,-3.0,-1.5,0e7a52cdff132505
+Scared,1,04-Final-Vocalizations/Scared/Scared-01.wav,1.08,Seal+Badger-chatter+Sea-lion,2.8,-1.1,5b42a0297c9bbd54
+Scared,2,04-Final-Vocalizations/Scared/Scared-02.wav,1.5,Seal+Badger-chatter+Sea-lion,4,-1.1,ba89ce560b7b0205
+Scared,3,04-Final-Vocalizations/Scared/Scared-03.wav,2.02,Seal+Badger-chatter+Sea-lion,5.0,-1.1,aa873013117246ff
+Exhausted,1,04-Final-Vocalizations/Exhausted/Exhausted-01.wav,1.87,Walrus-groan+Bear+Seal,-5.2,-1.8,846727a74b136274
+Exhausted,2,04-Final-Vocalizations/Exhausted/Exhausted-02.wav,2.6,Walrus-groan+Bear+Seal,-4,-1.8,ca279ab01b45ff3e
+Exhausted,3,04-Final-Vocalizations/Exhausted/Exhausted-03.wav,3.51,Walrus-groan+Bear+Seal,-3.0,-1.8,1646d943de876e4b
+Affectionate,Growly-01,04-Final-Vocalizations/Affectionate/Affectionate-Growly-01.wav,2.6,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,e12afd0ff1688b43
+Affectionate,Growly-02,04-Final-Vocalizations/Affectionate/Affectionate-Growly-02.wav,3.51,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,8366bddee16ce452
+Content,Growly-01,04-Final-Vocalizations/Content/Content-Growly-01.wav,2.4,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,f07a3c928a967cfe
+Content,Growly-02,04-Final-Vocalizations/Content/Content-Growly-02.wav,3.24,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,78669783286ed6c6
+Greeting,Growly-01,04-Final-Vocalizations/Greeting/Greeting-Growly-01.wav,1.6,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,52016dbf41d24b6c
+Greeting,Growly-02,04-Final-Vocalizations/Greeting/Greeting-Growly-02.wav,3.53,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,d7c6ab51c716ff12
+Questioning,Growly-01,04-Final-Vocalizations/Questioning/Questioning-Growly-01.wav,2.0,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a71fdd14ff77e01c
+Questioning,Growly-02,04-Final-Vocalizations/Questioning/Questioning-Growly-02.wav,4.37,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,976b598a52c9af06
+Conversational,Growly-01,04-Final-Vocalizations/Conversational/Conversational-Growly-01.wav,3.4,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,e5b7b8458d5dcd44
+Conversational,Growly-02,04-Final-Vocalizations/Conversational/Conversational-Growly-02.wav,7.29,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a6f405198d69f09a
+Agreeing,Growly-01,04-Final-Vocalizations/Agreeing/Agreeing-Growly-01.wav,1.8,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,4f832d9602648383
+Agreeing,Growly-02,04-Final-Vocalizations/Agreeing/Agreeing-Growly-02.wav,3.95,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,af5c33547865753c
+Confused,Growly-01,04-Final-Vocalizations/Confused/Confused-Growly-01.wav,2.0,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,d44ac78560696528
+Confused,Growly-02,04-Final-Vocalizations/Confused/Confused-Growly-02.wav,2.7,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,17e89e6f6ac9e25b
+Amused,Growly-01,04-Final-Vocalizations/Amused/Amused-Growly-01.wav,1.7,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,0569d016428df2e9
+Amused,Growly-02,04-Final-Vocalizations/Amused/Amused-Growly-02.wav,2.29,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,18db91d7911578e0
+Laughing,Growly-01,04-Final-Vocalizations/Laughing/Laughing-Growly-01.wav,2.2,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,89f0f381ee6f27df
+Laughing,Growly-02,04-Final-Vocalizations/Laughing/Laughing-Growly-02.wav,2.97,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,c01e7fa3d24e27dd
+Excited,Growly-01,04-Final-Vocalizations/Excited/Excited-Growly-01.wav,2.2,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,7bc6cdf283a533f8
+Excited,Growly-02,04-Final-Vocalizations/Excited/Excited-Growly-02.wav,2.97,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a84489aac11244b1
+Surprised,Growly-01,04-Final-Vocalizations/Surprised/Surprised-Growly-01.wav,1.2,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a06ad17baed74428
+Surprised,Growly-02,04-Final-Vocalizations/Surprised/Surprised-Growly-02.wav,1.62,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,0710f4af596768da
+Triumphant,Growly-01,04-Final-Vocalizations/Triumphant/Triumphant-Growly-01.wav,3.0,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a0285d578be3335b
+Triumphant,Growly-02,04-Final-Vocalizations/Triumphant/Triumphant-Growly-02.wav,4.05,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,4f73610f984a257a
+Hurt,Growly-01,04-Final-Vocalizations/Hurt/Hurt-Growly-01.wav,1.6,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,e2a868262dd265d1
+Hurt,Growly-02,04-Final-Vocalizations/Hurt/Hurt-Growly-02.wav,2.16,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,b44b480de17c312f
+Sad,Growly-01,04-Final-Vocalizations/Sad/Sad-Growly-01.wav,2.8,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,3e5b7b7a1984955e
+Sad,Growly-02,04-Final-Vocalizations/Sad/Sad-Growly-02.wav,3.78,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,05dde991507f734d
+Grieving,Growly-01,04-Final-Vocalizations/Grieving/Grieving-Growly-01.wav,4.0,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,60340146adf9b2ad
+Grieving,Growly-02,04-Final-Vocalizations/Grieving/Grieving-Growly-02.wav,5.4,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,cf940d292b933108
+Scared,Growly-01,04-Final-Vocalizations/Scared/Scared-Growly-01.wav,1.5,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,4ea694520bb4d836
+Scared,Growly-02,04-Final-Vocalizations/Scared/Scared-Growly-02.wav,2.02,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,167353937c4b0726
+Exhausted,Growly-01,04-Final-Vocalizations/Exhausted/Exhausted-Growly-01.wav,2.6,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,a6c74a21daee88d3
+Exhausted,Growly-02,04-Final-Vocalizations/Exhausted/Exhausted-Growly-02.wav,3.51,orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter,-2,-1.0,eb24cc87cb44b42f
+Growl,1,04-Final-Vocalizations/Growl/Growl-01.wav,3.0,V1-06_Growl+Bear+Tiger+Badger-snarl,0,-1.0,35100472c3fe047b
+Growl,2,04-Final-Vocalizations/Growl/Growl-02.wav,3.0,V1-06_Growl+Bear+Tiger+Badger-snarl,-2,-1.0,246936c5127c47ed
+Growl,3,04-Final-Vocalizations/Growl/Growl-03.wav,3.0,V1-06_Growl+Bear+Tiger+Badger-snarl,-4,-1.0,54206e2d3bf88321
+Affectionate,Kala-01,04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-01.wav,1.93,Affectionate-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,276a3334afbcd201
+Affectionate,Kala-02,04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-02.wav,2.6,Affectionate-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,e861bc0689c88943
+Affectionate,Kala-Growly-01,04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-Growly-01.wav,2.68,Affectionate-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,eafbd39eeab88d01
+Content,Kala-01,04-Final-Vocalizations/Kala/Content/Content-Kala-01.wav,1.78,Content-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,676639db744a4117
+Content,Kala-02,04-Final-Vocalizations/Kala/Content/Content-Kala-02.wav,2.4,Content-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,71c5cf642536c50b
+Content,Kala-Growly-01,04-Final-Vocalizations/Kala/Content/Content-Kala-Growly-01.wav,2.47,Content-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,cac312d6cb9ffc16
+Greeting,Kala-01,04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-01.wav,1.19,Greeting-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,bcd038e519c0cf0d
+Greeting,Kala-02,04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-02.wav,1.6,Greeting-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,7dbb3cc8148da702
+Greeting,Kala-Growly-01,04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-Growly-01.wav,1.65,Greeting-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,2fb3e73d9b7ca42c
+Questioning,Kala-01,04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-01.wav,1.48,Questioning-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,18cc92b73ff1af06
+Questioning,Kala-02,04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-02.wav,2.0,Questioning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,29bbc537e2eca04d
+Questioning,Kala-Growly-01,04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-Growly-01.wav,2.06,Questioning-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,bfd5f4df51a1e144
+Conversational,Kala-01,04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-01.wav,2.52,Conversational-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,e3cb060b48e27aa9
+Conversational,Kala-02,04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-02.wav,3.4,Conversational-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,f640fac2ae44ab7f
+Conversational,Kala-Growly-01,04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-Growly-01.wav,3.51,Conversational-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,fe4efacaec17e753
+Agreeing,Kala-01,04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-01.wav,1.34,Agreeing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,b81d625c836d7c3d
+Agreeing,Kala-02,04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-02.wav,1.8,Agreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,3d509121f85f0d79
+Agreeing,Kala-Growly-01,04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-Growly-01.wav,1.86,Agreeing-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,57a5ffe8f183e78f
+Disagreeing,Kala-01,04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-01.wav,1.41,Disagreeing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,42ab4969cac5a1d6
+Disagreeing,Kala-02,04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-02.wav,1.9,Disagreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,6d1bc27d0e00bb7f
+Disagreeing,Kala-Growly-01,04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-Growly-01.wav,1.96,Disagreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,126a9ccbdea7dd9f
+Confused,Kala-01,04-Final-Vocalizations/Kala/Confused/Confused-Kala-01.wav,1.48,Confused-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,3fa75f90c5257520
+Confused,Kala-02,04-Final-Vocalizations/Kala/Confused/Confused-Kala-02.wav,2.0,Confused-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,3f49d6ac97864ac8
+Confused,Kala-Growly-01,04-Final-Vocalizations/Kala/Confused/Confused-Kala-Growly-01.wav,2.06,Confused-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,da49c240ec2f46ac
+Amused,Kala-01,04-Final-Vocalizations/Kala/Amused/Amused-Kala-01.wav,1.26,Amused-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,a4e0d69d131c86b1
+Amused,Kala-02,04-Final-Vocalizations/Kala/Amused/Amused-Kala-02.wav,1.7,Amused-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,2c7d495501cf793a
+Amused,Kala-Growly-01,04-Final-Vocalizations/Kala/Amused/Amused-Kala-Growly-01.wav,1.75,Amused-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,aa4b89900958bf0b
+Laughing,Kala-01,04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-01.wav,1.63,Laughing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,3c9ec004e36111ae
+Laughing,Kala-02,04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-02.wav,2.2,Laughing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,787096a04c5f1d4e
+Laughing,Kala-Growly-01,04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-Growly-01.wav,2.27,Laughing-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,cea29309cf8e57b8
+Excited,Kala-01,04-Final-Vocalizations/Kala/Excited/Excited-Kala-01.wav,1.63,Excited-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,69ac46f607c04832
+Excited,Kala-02,04-Final-Vocalizations/Kala/Excited/Excited-Kala-02.wav,2.2,Excited-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,9e9fbbafe71a6ae8
+Excited,Kala-Growly-01,04-Final-Vocalizations/Kala/Excited/Excited-Kala-Growly-01.wav,2.27,Excited-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,71c7d2edbf72aa9e
+Surprised,Kala-01,04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-01.wav,0.89,Surprised-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,bae4888f60e7c60c
+Surprised,Kala-02,04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-02.wav,1.2,Surprised-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,4a27e7289da9a473
+Surprised,Kala-Growly-01,04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-Growly-01.wav,1.24,Surprised-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,9c6035c455fffef3
+Annoyed,Kala-01,04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-01.wav,1.48,Annoyed-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,f9b8256a54b1b478
+Annoyed,Kala-02,04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-02.wav,2.0,Annoyed-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,2d6ee06d68032931
+Annoyed,Kala-Growly-01,04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-Growly-01.wav,2.06,Annoyed-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,0777b3dde1940cc8
+Frustrated,Kala-01,04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-01.wav,1.78,Frustrated-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,aee49ed23f216c04
+Frustrated,Kala-02,04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-02.wav,2.4,Frustrated-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,cdb67b566d5f8d1b
+Frustrated,Kala-Growly-01,04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-Growly-01.wav,2.47,Frustrated-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,b1d166b031adea5f
+Warning,Kala-01,04-Final-Vocalizations/Kala/Warning/Warning-Kala-01.wav,1.63,Warning-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,db042a12771d089b
+Warning,Kala-02,04-Final-Vocalizations/Kala/Warning/Warning-Kala-02.wav,2.2,Warning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,d1b1facd89aa5d12
+Warning,Kala-Growly-01,04-Final-Vocalizations/Kala/Warning/Warning-Kala-Growly-01.wav,2.27,Warning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,474b28995d6ecf91
+Angry,Kala-01,04-Final-Vocalizations/Kala/Angry/Angry-Kala-01.wav,2.08,Angry-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,37b45e87251cfd8c
+Angry,Kala-02,04-Final-Vocalizations/Kala/Angry/Angry-Kala-02.wav,2.8,Angry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,6e857f6ad3ce6e2a
+Angry,Kala-Growly-01,04-Final-Vocalizations/Kala/Angry/Angry-Kala-Growly-01.wav,2.89,Angry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,9193a131fbc0792c
+Battle-cry,Kala-01,04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-01.wav,2.38,Battle-cry-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,fcfdbfc4cacfd85b
+Battle-cry,Kala-02,04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-02.wav,3.12,Battle-cry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,7f2e370e46a24bae
+Battle-cry,Kala-Growly-01,04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-Growly-01.wav,3.22,Battle-cry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,d1421d91bb1dd331
+Triumphant,Kala-01,04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-01.wav,2.23,Triumphant-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,dad7e6bc611dc5a2
+Triumphant,Kala-02,04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-02.wav,3.0,Triumphant-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,67e4cc0328c75137
+Triumphant,Kala-Growly-01,04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-Growly-01.wav,3.09,Triumphant-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,09e6b9980c68fa2d
+Hurt,Kala-01,04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-01.wav,1.19,Hurt-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,9282752269433cbb
+Hurt,Kala-02,04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-02.wav,1.6,Hurt-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,ede37e8ecf6a7ef4
+Hurt,Kala-Growly-01,04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-Growly-01.wav,1.65,Hurt-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,33d44a6e61c7a32e
+Sad,Kala-01,04-Final-Vocalizations/Kala/Sad/Sad-Kala-01.wav,2.08,Sad-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,a6678c890fcb117e
+Sad,Kala-02,04-Final-Vocalizations/Kala/Sad/Sad-Kala-02.wav,2.8,Sad-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,bdb33a9e30df38fc
+Sad,Kala-Growly-01,04-Final-Vocalizations/Kala/Sad/Sad-Kala-Growly-01.wav,2.89,Sad-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,393483c4cd8a9246
+Grieving,Kala-01,04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-01.wav,2.97,Grieving-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,3cbc6fd5f3ad3773
+Grieving,Kala-02,04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-02.wav,4.0,Grieving-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,626de9650387c906
+Grieving,Kala-Growly-01,04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-Growly-01.wav,4.12,Grieving-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,c080edeed4803cd5
+Scared,Kala-01,04-Final-Vocalizations/Kala/Scared/Scared-Kala-01.wav,1.11,Scared-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,359b66f43d9c51d7
+Scared,Kala-02,04-Final-Vocalizations/Kala/Scared/Scared-Kala-02.wav,1.5,Scared-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,629a330045f06256
+Scared,Kala-Growly-01,04-Final-Vocalizations/Kala/Scared/Scared-Kala-Growly-01.wav,1.55,Scared-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,54b57f767956ba5c
+Exhausted,Kala-01,04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-01.wav,1.93,Exhausted-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,280d89e35b943c23
+Exhausted,Kala-02,04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-02.wav,2.6,Exhausted-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,f8e7730c5fe8b9bc
+Exhausted,Kala-Growly-01,04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-Growly-01.wav,2.68,Exhausted-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,10789a54c8f7fec3
+Growl,Kala-01,04-Final-Vocalizations/Kala/Growl/Growl-Kala-01.wav,3.09,Growl-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.0,-1.9,aef2bcfe973c5e65
+Growl,Kala-02,04-Final-Vocalizations/Kala/Growl/Growl-Kala-02.wav,3.0,Growl-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat,4.7,-1.9,179052b4045d4c49
+Growl,Kala-Growly-01,04-Final-Vocalizations/Kala/Growl/Growl-Kala-Growly-01.wav,3.09,Growl-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source,3.2,-1.6,ba5ef0e40ea8038c
+Affectionate,Tikka-01,04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-01.wav,1.77,Affectionate-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,9a2098463d01ac57
+Affectionate,Tikka-02,04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-02.wav,2.38,Affectionate-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,bafcc102fc3e5f10
+Affectionate,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-Growly-01.wav,2.45,Affectionate-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,0f3b1c6b74ca2d20
+Content,Tikka-01,04-Final-Vocalizations/Tikka/Content/Content-Tikka-01.wav,1.63,Content-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,721bd4f4f31e364f
+Content,Tikka-02,04-Final-Vocalizations/Tikka/Content/Content-Tikka-02.wav,2.2,Content-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,625708684cf7eb13
+Content,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Content/Content-Tikka-Growly-01.wav,2.26,Content-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,90ea6c09f80e4f28
+Greeting,Tikka-01,04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-01.wav,1.09,Greeting-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,601fa43ebfdd1ea3
+Greeting,Tikka-02,04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-02.wav,1.47,Greeting-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,784509e4619b46ac
+Greeting,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-Growly-01.wav,1.51,Greeting-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,bea384b53138f499
+Questioning,Tikka-01,04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-01.wav,1.36,Questioning-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,875498e81276f08a
+Questioning,Tikka-02,04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-02.wav,1.83,Questioning-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,a93ed36f7412407d
+Questioning,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-Growly-01.wav,1.89,Questioning-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,ba06d96bbbc9c464
+Conversational,Tikka-01,04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-01.wav,2.31,Conversational-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,e72d53d098963eeb
+Conversational,Tikka-02,04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-02.wav,3.11,Conversational-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,bbda63ec471c9380
+Conversational,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-Growly-01.wav,3.21,Conversational-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,05232e7f4819a95e
+Agreeing,Tikka-01,04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-01.wav,1.22,Agreeing-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,168fa8a4ea29e60b
+Agreeing,Tikka-02,04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-02.wav,1.65,Agreeing-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,8a0877f15de2b5d8
+Agreeing,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-Growly-01.wav,1.7,Agreeing-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,956837fdddb4af43
+Disagreeing,Tikka-01,04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-01.wav,1.29,Disagreeing-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,1ee576dc083902d1
+Disagreeing,Tikka-02,04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-02.wav,1.74,Disagreeing-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,f75efd5837dd48b3
+Disagreeing,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-Growly-01.wav,1.79,Disagreeing-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,bd8628f11b6c4cb5
+Confused,Tikka-01,04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-01.wav,1.36,Confused-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,264508b73e447e8f
+Confused,Tikka-02,04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-02.wav,1.83,Confused-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,a1144c787a4e8845
+Confused,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-Growly-01.wav,1.89,Confused-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,fc8fbaf59ca0517e
+Amused,Tikka-01,04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-01.wav,1.15,Amused-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,eb6186b248934146
+Amused,Tikka-02,04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-02.wav,1.56,Amused-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,e0639e2ae959d12a
+Amused,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-Growly-01.wav,1.6,Amused-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,80914483ee186a42
+Laughing,Tikka-01,04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-01.wav,1.49,Laughing-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,8da15da444deb298
+Laughing,Tikka-02,04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-02.wav,2.02,Laughing-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,4ed567c0fe83b030
+Laughing,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-Growly-01.wav,2.08,Laughing-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,020fd19c30c23218
+Excited,Tikka-01,04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-01.wav,1.49,Excited-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,e623f48f023ef04d
+Excited,Tikka-02,04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-02.wav,2.02,Excited-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,13aaa4929dfd557f
+Excited,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-Growly-01.wav,2.08,Excited-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,a7b1ae1e8db85fe0
+Surprised,Tikka-01,04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-01.wav,0.82,Surprised-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,363a2903da097bdc
+Surprised,Tikka-02,04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-02.wav,1.1,Surprised-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,b5304ad1484a14fa
+Surprised,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-Growly-01.wav,1.13,Surprised-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,9dc34a418001427d
+Annoyed,Tikka-01,04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-01.wav,1.36,Annoyed-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,0dbc48532a401b9d
+Annoyed,Tikka-02,04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-02.wav,1.83,Annoyed-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,2df6616aa5277f78
+Annoyed,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-Growly-01.wav,1.89,Annoyed-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,6964e7edde95b449
+Frustrated,Tikka-01,04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-01.wav,1.63,Frustrated-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,f4d8df94450e391b
+Frustrated,Tikka-02,04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-02.wav,2.2,Frustrated-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,7432d460d1cd260f
+Frustrated,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-Growly-01.wav,2.26,Frustrated-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,503b693087891717
+Warning,Tikka-01,04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-01.wav,1.49,Warning-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,1d38571ad321fdbc
+Warning,Tikka-02,04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-02.wav,2.02,Warning-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,10508abbdc88d228
+Warning,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-Growly-01.wav,2.08,Warning-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,65ed8df03a847844
+Angry,Tikka-01,04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-01.wav,1.9,Angry-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,33ff21a700ffb7b7
+Angry,Tikka-02,04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-02.wav,2.56,Angry-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,8c2b178e6205520a
+Angry,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-Growly-01.wav,2.64,Angry-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,119aab27cc468462
+Battle-cry,Tikka-01,04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-01.wav,2.17,Battle-cry-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,0487f27ffa9e0ec7
+Battle-cry,Tikka-02,04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-02.wav,2.86,Battle-cry-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,caccc35601b2b3c7
+Battle-cry,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-Growly-01.wav,2.95,Battle-cry-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,ad4cc5be9af4faa8
+Triumphant,Tikka-01,04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-01.wav,2.04,Triumphant-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,2e6df3f1d1016bf8
+Triumphant,Tikka-02,04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-02.wav,2.75,Triumphant-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,0afc34786370109a
+Triumphant,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-Growly-01.wav,2.83,Triumphant-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,31a27166f5947625
+Hurt,Tikka-01,04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-01.wav,1.09,Hurt-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,1a49c0759766b4a6
+Hurt,Tikka-02,04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-02.wav,1.47,Hurt-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,902ece65cf023629
+Hurt,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-Growly-01.wav,1.51,Hurt-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,dbae6812195e91df
+Sad,Tikka-01,04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-01.wav,1.9,Sad-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,f6820760e5676e2a
+Sad,Tikka-02,04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-02.wav,2.56,Sad-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,af38484380dee100
+Sad,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-Growly-01.wav,2.64,Sad-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,137e93652b8df15a
+Grieving,Tikka-01,04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-01.wav,2.72,Grieving-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,6c3e22bde6d42204
+Grieving,Tikka-02,04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-02.wav,3.66,Grieving-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,d057d856dac01133
+Grieving,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-Growly-01.wav,3.77,Grieving-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,55c4586d7d9ec580
+Scared,Tikka-01,04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-01.wav,1.02,Scared-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,698d3852aa900b27
+Scared,Tikka-02,04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-02.wav,1.37,Scared-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,ebb73bec99a59413
+Scared,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-Growly-01.wav,1.42,Scared-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,9f630c0c0722c402
+Exhausted,Tikka-01,04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-01.wav,1.77,Exhausted-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,ba4e37687271d9e9
+Exhausted,Tikka-02,04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-02.wav,2.38,Exhausted-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,1cb816266c2e5f64
+Exhausted,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-Growly-01.wav,2.45,Exhausted-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,e442c6b9b7858b60
+Growl,Tikka-01,04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-01.wav,2.83,Growl-01.wav rubberband teen +6st brighter tempo1.06,6.0,-1.3,f1688b8cfaaac85b
+Growl,Tikka-02,04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-02.wav,2.75,Growl-02.wav rubberband teen +6st brighter tempo1.06,6.7,-1.3,a6db52f3526c66e4
+Growl,Tikka-Growly-01,04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-Growly-01.wav,2.83,Growl-02.wav rubberband teen +6st brighter tempo1.06 growly-source,5.2,-1.0,ef4b45e85e13b46f
+Affectionate,Nib-01,04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-01.wav,1.56,Affectionate-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,c4b0a05bb40236ec
+Affectionate,Nib-02,04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-02.wav,2.1,Affectionate-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,6def8718a6f19ee1
+Affectionate,Nib-Growly-01,04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-Growly-01.wav,2.17,Affectionate-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,90bf1f45d310f6f6
+Content,Nib-01,04-Final-Vocalizations/Nib/Content/Content-Nib-01.wav,1.44,Content-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,d5dd1ffd601391aa
+Content,Nib-02,04-Final-Vocalizations/Nib/Content/Content-Nib-02.wav,1.94,Content-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,7cf21f0c4cef57bb
+Content,Nib-Growly-01,04-Final-Vocalizations/Nib/Content/Content-Nib-Growly-01.wav,2.0,Content-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,9f7bfd1869419e77
+Greeting,Nib-01,04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-01.wav,0.96,Greeting-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,39764c8006512c1b
+Greeting,Nib-02,04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-02.wav,1.29,Greeting-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,2c23f3dfbd2abd87
+Greeting,Nib-Growly-01,04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-Growly-01.wav,1.33,Greeting-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,09853060ef93799c
+Questioning,Nib-01,04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-01.wav,1.2,Questioning-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,91d046c33adba69b
+Questioning,Nib-02,04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-02.wav,1.62,Questioning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,647689311eb45879
+Questioning,Nib-Growly-01,04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-Growly-01.wav,1.67,Questioning-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,c5e9a61fb9b0d670
+Conversational,Nib-01,04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-01.wav,2.04,Conversational-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,f0a0f123e1152d1a
+Conversational,Nib-02,04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-02.wav,2.75,Conversational-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,c206fd5b0e4c9e4f
+Conversational,Nib-Growly-01,04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-Growly-01.wav,2.83,Conversational-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,177196c87ca4cc38
+Agreeing,Nib-01,04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-01.wav,1.08,Agreeing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,4541c055d0e0556b
+Agreeing,Nib-02,04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-02.wav,1.46,Agreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,6e15c4eb743c7412
+Agreeing,Nib-Growly-01,04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-Growly-01.wav,1.5,Agreeing-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,5c6d419c8d1ba47b
+Disagreeing,Nib-01,04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-01.wav,1.14,Disagreeing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,6237ed5b28c04484
+Disagreeing,Nib-02,04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-02.wav,1.54,Disagreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,22cf63b56fff4235
+Disagreeing,Nib-Growly-01,04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-Growly-01.wav,1.58,Disagreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,19590dabf6ee9527
+Confused,Nib-01,04-Final-Vocalizations/Nib/Confused/Confused-Nib-01.wav,1.2,Confused-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,00e478d6b290ba0d
+Confused,Nib-02,04-Final-Vocalizations/Nib/Confused/Confused-Nib-02.wav,1.62,Confused-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,b1cbaa36cc068e41
+Confused,Nib-Growly-01,04-Final-Vocalizations/Nib/Confused/Confused-Nib-Growly-01.wav,1.67,Confused-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,55cc356a101795ea
+Amused,Nib-01,04-Final-Vocalizations/Nib/Amused/Amused-Nib-01.wav,1.02,Amused-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,d27450823e67b9ca
+Amused,Nib-02,04-Final-Vocalizations/Nib/Amused/Amused-Nib-02.wav,1.38,Amused-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,f8157adfe510f7f6
+Amused,Nib-Growly-01,04-Final-Vocalizations/Nib/Amused/Amused-Nib-Growly-01.wav,1.42,Amused-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,4da1a41bebd9c6a8
+Laughing,Nib-01,04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-01.wav,1.32,Laughing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,b4fa72bf28edee20
+Laughing,Nib-02,04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-02.wav,1.78,Laughing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,7c32a09439d169f7
+Laughing,Nib-Growly-01,04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-Growly-01.wav,1.83,Laughing-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,3480db44c2f8c4ed
+Excited,Nib-01,04-Final-Vocalizations/Nib/Excited/Excited-Nib-01.wav,1.32,Excited-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,14b53de9818f0776
+Excited,Nib-02,04-Final-Vocalizations/Nib/Excited/Excited-Nib-02.wav,1.78,Excited-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,d944f5b70b1247bd
+Excited,Nib-Growly-01,04-Final-Vocalizations/Nib/Excited/Excited-Nib-Growly-01.wav,1.83,Excited-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,7d42fc9bfd4c7f83
+Surprised,Nib-01,04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-01.wav,0.72,Surprised-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,3ace53868f71f593
+Surprised,Nib-02,04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-02.wav,0.97,Surprised-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,271da724bf759249
+Surprised,Nib-Growly-01,04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-Growly-01.wav,1.0,Surprised-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,be48eede2b072fd8
+Annoyed,Nib-01,04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-01.wav,1.2,Annoyed-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,32cd2d65f233e2fc
+Annoyed,Nib-02,04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-02.wav,1.62,Annoyed-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,2b746a50e9c3cb93
+Annoyed,Nib-Growly-01,04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-Growly-01.wav,1.67,Annoyed-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,fcde0196d0451af9
+Frustrated,Nib-01,04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-01.wav,1.44,Frustrated-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,c5e95685310d197e
+Frustrated,Nib-02,04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-02.wav,1.94,Frustrated-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,d08206baf45154a9
+Frustrated,Nib-Growly-01,04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-Growly-01.wav,2.0,Frustrated-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,b16a3e36c06c3d51
+Warning,Nib-01,04-Final-Vocalizations/Nib/Warning/Warning-Nib-01.wav,1.32,Warning-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,50799b48cd6c0ba3
+Warning,Nib-02,04-Final-Vocalizations/Nib/Warning/Warning-Nib-02.wav,1.78,Warning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,38fb7bc85fec30c0
+Warning,Nib-Growly-01,04-Final-Vocalizations/Nib/Warning/Warning-Nib-Growly-01.wav,1.83,Warning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,43fd5eb0eb397d17
+Angry,Nib-01,04-Final-Vocalizations/Nib/Angry/Angry-Nib-01.wav,1.68,Angry-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,9d77c27316ca8bfd
+Angry,Nib-02,04-Final-Vocalizations/Nib/Angry/Angry-Nib-02.wav,2.27,Angry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,73a2b5f81ac5ac68
+Angry,Nib-Growly-01,04-Final-Vocalizations/Nib/Angry/Angry-Nib-Growly-01.wav,2.33,Angry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,1eab770b5964545c
+Battle-cry,Nib-01,04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-01.wav,1.92,Battle-cry-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,05e586d0252464e6
+Battle-cry,Nib-02,04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-02.wav,2.53,Battle-cry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,de0f6a872a514691
+Battle-cry,Nib-Growly-01,04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-Growly-01.wav,2.6,Battle-cry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,c5c0ea9bca40251b
+Triumphant,Nib-01,04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-01.wav,1.8,Triumphant-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,8787ad46f6814fc3
+Triumphant,Nib-02,04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-02.wav,2.43,Triumphant-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,e1905a5dd993c547
+Triumphant,Nib-Growly-01,04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-Growly-01.wav,2.5,Triumphant-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,5bacdf6768a42730
+Hurt,Nib-01,04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-01.wav,0.96,Hurt-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,b26a506928c75a05
+Hurt,Nib-02,04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-02.wav,1.29,Hurt-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,f15756235a85fb29
+Hurt,Nib-Growly-01,04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-Growly-01.wav,1.33,Hurt-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,19e8e3e23e857946
+Sad,Nib-01,04-Final-Vocalizations/Nib/Sad/Sad-Nib-01.wav,1.68,Sad-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,f1598e4571817ec6
+Sad,Nib-02,04-Final-Vocalizations/Nib/Sad/Sad-Nib-02.wav,2.27,Sad-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,eaf24a74c13272cf
+Sad,Nib-Growly-01,04-Final-Vocalizations/Nib/Sad/Sad-Nib-Growly-01.wav,2.33,Sad-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,bc97e8677ad9d362
+Grieving,Nib-01,04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-01.wav,2.4,Grieving-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,06d1c9cae3f7cd54
+Grieving,Nib-02,04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-02.wav,3.24,Grieving-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,9bbff67f0ea33eb8
+Grieving,Nib-Growly-01,04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-Growly-01.wav,3.33,Grieving-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,55ff3f04369d79f8
+Scared,Nib-01,04-Final-Vocalizations/Nib/Scared/Scared-Nib-01.wav,0.9,Scared-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,11b671389943be2c
+Scared,Nib-02,04-Final-Vocalizations/Nib/Scared/Scared-Nib-02.wav,1.21,Scared-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,07fc5124c1429dec
+Scared,Nib-Growly-01,04-Final-Vocalizations/Nib/Scared/Scared-Nib-Growly-01.wav,1.25,Scared-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,2c9da7240774e515
+Exhausted,Nib-01,04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-01.wav,1.56,Exhausted-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,b80e798a89704262
+Exhausted,Nib-02,04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-02.wav,2.1,Exhausted-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,7d289172bb2508e1
+Exhausted,Nib-Growly-01,04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-Growly-01.wav,2.17,Exhausted-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,bca2bcbe84566e33
+Growl,Nib-01,04-Final-Vocalizations/Nib/Growl/Growl-Nib-01.wav,2.5,Growl-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.0,-1.5,211e5247615643b7
+Growl,Nib-02,04-Final-Vocalizations/Nib/Growl/Growl-Nib-02.wav,2.43,Growl-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter,8.7,-1.5,c8c60bb6de75abcd
+Growl,Nib-Growly-01,04-Final-Vocalizations/Nib/Growl/Growl-Nib-Growly-01.wav,2.5,Growl-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source,7.2,-1.2,f3dcc133c0ed45a7

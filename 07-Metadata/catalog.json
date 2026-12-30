@@ -1,0 +1,3222 @@
+[
+  {
+    "emotion": "Affectionate",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Affectionate/Affectionate-01.wav",
+    "duration": "1.87",
+    "sources": "Bear-cub+Seal+Walrus-groan",
+    "pitch_semitones": "-3.2",
+    "peak_dbfs": "-1.5",
+    "sha256": "c349242abd3982d3"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Affectionate/Affectionate-02.wav",
+    "duration": "2.6",
+    "sources": "Bear-cub+Seal+Walrus-groan",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.5",
+    "sha256": "9eb1e50ebbaa3239"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Affectionate/Affectionate-03.wav",
+    "duration": "3.51",
+    "sources": "Bear-cub+Seal+Walrus-groan",
+    "pitch_semitones": "-1.0",
+    "peak_dbfs": "-1.5",
+    "sha256": "feabb889bc301746"
+  },
+  {
+    "emotion": "Content",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Content/Content-01.wav",
+    "duration": "1.73",
+    "sources": "Walrus-groan+Bear-cub+Bear",
+    "pitch_semitones": "-4.2",
+    "peak_dbfs": "-1.7",
+    "sha256": "1c47d4fd06f284b8"
+  },
+  {
+    "emotion": "Content",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Content/Content-02.wav",
+    "duration": "2.4",
+    "sources": "Walrus-groan+Bear-cub+Bear",
+    "pitch_semitones": "-3",
+    "peak_dbfs": "-1.7",
+    "sha256": "a95138ff4b94b580"
+  },
+  {
+    "emotion": "Content",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Content/Content-03.wav",
+    "duration": "3.24",
+    "sources": "Walrus-groan+Bear-cub+Bear",
+    "pitch_semitones": "-2.0",
+    "peak_dbfs": "-1.7",
+    "sha256": "482035df1d3f0ae5"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Greeting/Greeting-01.wav",
+    "duration": "1.15",
+    "sources": "Bear+Sea-lion+Bear-cub",
+    "pitch_semitones": "-1.2",
+    "peak_dbfs": "-1.3",
+    "sha256": "a9f99cd9ad4237c0"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Greeting/Greeting-02.wav",
+    "duration": "1.6",
+    "sources": "Bear+Sea-lion+Bear-cub",
+    "pitch_semitones": "0",
+    "peak_dbfs": "-1.3",
+    "sha256": "9e5d6c5ac67fd0e5"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Greeting/Greeting-03.wav",
+    "duration": "3.53",
+    "sources": "Bear+Sea-lion+Bear-cub",
+    "pitch_semitones": "1.0",
+    "peak_dbfs": "-1.3",
+    "sha256": "376487eaaed6ee03"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Questioning/Questioning-01.wav",
+    "duration": "1.44",
+    "sources": "Bear+Sea-lion+Seal",
+    "pitch_semitones": "0.8",
+    "peak_dbfs": "-1.2",
+    "sha256": "71884fe3777eab18"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Questioning/Questioning-02.wav",
+    "duration": "2.0",
+    "sources": "Bear+Sea-lion+Seal",
+    "pitch_semitones": "2",
+    "peak_dbfs": "-1.2",
+    "sha256": "c0bfccf3d26b0d6e"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Questioning/Questioning-03.wav",
+    "duration": "4.37",
+    "sources": "Bear+Sea-lion+Seal",
+    "pitch_semitones": "3.0",
+    "peak_dbfs": "-1.2",
+    "sha256": "5ccb6f0f3c7ed206"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Conversational/Conversational-01.wav",
+    "duration": "2.45",
+    "sources": "Bear+Seal+Sea-lion",
+    "pitch_semitones": "-2.2",
+    "peak_dbfs": "-1.5",
+    "sha256": "1bb1228120a3f63a"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Conversational/Conversational-02.wav",
+    "duration": "3.4",
+    "sources": "Bear+Seal+Sea-lion",
+    "pitch_semitones": "-1",
+    "peak_dbfs": "-1.5",
+    "sha256": "b514ae447183b91c"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Conversational/Conversational-03.wav",
+    "duration": "7.29",
+    "sources": "Bear+Seal+Sea-lion",
+    "pitch_semitones": "0.0",
+    "peak_dbfs": "-1.5",
+    "sha256": "b6f29ea056e52ec1"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Agreeing/Agreeing-01.wav",
+    "duration": "1.3",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-3.2",
+    "peak_dbfs": "-1.6",
+    "sha256": "e136c77b5c5ef32e"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Agreeing/Agreeing-02.wav",
+    "duration": "1.8",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.6",
+    "sha256": "72c463e5fac6b135"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Agreeing/Agreeing-03.wav",
+    "duration": "3.95",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-1.0",
+    "peak_dbfs": "-1.6",
+    "sha256": "6e91fca6364f3f23"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Disagreeing/Disagreeing-01.wav",
+    "duration": "1.37",
+    "sources": "Bear+Badger-snarl+Walrus-groan",
+    "pitch_semitones": "-0.19999999999999996",
+    "peak_dbfs": "-1.4",
+    "sha256": "5507231b0943ff76"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Disagreeing/Disagreeing-02.wav",
+    "duration": "1.9",
+    "sources": "Bear+Badger-snarl+Walrus-groan",
+    "pitch_semitones": "1",
+    "peak_dbfs": "-1.4",
+    "sha256": "cb66f176e4ffbc61"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Disagreeing/Disagreeing-03.wav",
+    "duration": "2.56",
+    "sources": "Bear+Badger-snarl+Walrus-groan",
+    "pitch_semitones": "2.0",
+    "peak_dbfs": "-1.4",
+    "sha256": "00dd09201b6b07dd"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Confused/Confused-01.wav",
+    "duration": "1.44",
+    "sources": "Seal+Sea-lion+Bear-cub",
+    "pitch_semitones": "1.8",
+    "peak_dbfs": "-1.3",
+    "sha256": "224c79122a91a640"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Confused/Confused-02.wav",
+    "duration": "2.0",
+    "sources": "Seal+Sea-lion+Bear-cub",
+    "pitch_semitones": "3",
+    "peak_dbfs": "-1.3",
+    "sha256": "1772978b834da7eb"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Confused/Confused-03.wav",
+    "duration": "2.7",
+    "sources": "Seal+Sea-lion+Bear-cub",
+    "pitch_semitones": "4.0",
+    "peak_dbfs": "-1.3",
+    "sha256": "ab4e98ac042f0a37"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Amused/Amused-01.wav",
+    "duration": "1.22",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "0.8",
+    "peak_dbfs": "-1.1",
+    "sha256": "0f2ceca5e8778be8"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Amused/Amused-02.wav",
+    "duration": "1.7",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "2",
+    "peak_dbfs": "-1.1",
+    "sha256": "76fb1dbaf9bdd3e0"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Amused/Amused-03.wav",
+    "duration": "2.29",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "3.0",
+    "peak_dbfs": "-1.1",
+    "sha256": "15a8c8ea1cfad723"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Laughing/Laughing-01.wav",
+    "duration": "1.58",
+    "sources": "Badger-chatter+Sea-lion+Seal",
+    "pitch_semitones": "-0.19999999999999996",
+    "peak_dbfs": "-0.9",
+    "sha256": "1d2462058c334023"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Laughing/Laughing-02.wav",
+    "duration": "2.2",
+    "sources": "Badger-chatter+Sea-lion+Seal",
+    "pitch_semitones": "1",
+    "peak_dbfs": "-0.9",
+    "sha256": "25c3126809b6c927"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Laughing/Laughing-03.wav",
+    "duration": "2.97",
+    "sources": "Badger-chatter+Sea-lion+Seal",
+    "pitch_semitones": "2.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "e5b0ae8288d48de4"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Excited/Excited-01.wav",
+    "duration": "1.58",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "1.8",
+    "peak_dbfs": "-0.9",
+    "sha256": "b246f584546644f1"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Excited/Excited-02.wav",
+    "duration": "2.2",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "3",
+    "peak_dbfs": "-0.9",
+    "sha256": "71387b5115342c1f"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Excited/Excited-03.wav",
+    "duration": "2.97",
+    "sources": "Badger-chatter+Sea-lion+Bear-cub",
+    "pitch_semitones": "4.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "97de58dcab734f84"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Surprised/Surprised-01.wav",
+    "duration": "0.86",
+    "sources": "Sea-lion+Badger-chatter+Seal",
+    "pitch_semitones": "2.8",
+    "peak_dbfs": "-0.9",
+    "sha256": "116c0cc58014d888"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Surprised/Surprised-02.wav",
+    "duration": "1.2",
+    "sources": "Sea-lion+Badger-chatter+Seal",
+    "pitch_semitones": "4",
+    "peak_dbfs": "-0.9",
+    "sha256": "320cadf0a71780dc"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Surprised/Surprised-03.wav",
+    "duration": "1.62",
+    "sources": "Sea-lion+Badger-chatter+Seal",
+    "pitch_semitones": "5.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "74d206eba2de0df2"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Annoyed/Annoyed-01.wav",
+    "duration": "1.44",
+    "sources": "Bear+Badger-snarl+Tiger",
+    "pitch_semitones": "-1.2",
+    "peak_dbfs": "-1.2",
+    "sha256": "090160b3be74f97b"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Annoyed/Annoyed-02.wav",
+    "duration": "2.0",
+    "sources": "Bear+Badger-snarl+Tiger",
+    "pitch_semitones": "0",
+    "peak_dbfs": "-1.2",
+    "sha256": "5deb24ec34490dbd"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Annoyed/Annoyed-03.wav",
+    "duration": "2.7",
+    "sources": "Bear+Badger-snarl+Tiger",
+    "pitch_semitones": "1.0",
+    "peak_dbfs": "-1.2",
+    "sha256": "3bbcb8beb1b8f1a0"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Frustrated/Frustrated-01.wav",
+    "duration": "1.73",
+    "sources": "Badger-snarl+Bear+Lion",
+    "pitch_semitones": "-0.19999999999999996",
+    "peak_dbfs": "-1.0",
+    "sha256": "c23c12d29f9e8331"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Frustrated/Frustrated-02.wav",
+    "duration": "2.4",
+    "sources": "Badger-snarl+Bear+Lion",
+    "pitch_semitones": "1",
+    "peak_dbfs": "-1.0",
+    "sha256": "58172664e488ee20"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Frustrated/Frustrated-03.wav",
+    "duration": "3.24",
+    "sources": "Badger-snarl+Bear+Lion",
+    "pitch_semitones": "2.0",
+    "peak_dbfs": "-1.0",
+    "sha256": "9de08723fc5dff85"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Warning/Warning-01.wav",
+    "duration": "1.58",
+    "sources": "Bear+Tiger+Lion",
+    "pitch_semitones": "-2.2",
+    "peak_dbfs": "-0.9",
+    "sha256": "b9c89346a0e74618"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Warning/Warning-02.wav",
+    "duration": "2.2",
+    "sources": "Bear+Tiger+Lion",
+    "pitch_semitones": "-1",
+    "peak_dbfs": "-0.9",
+    "sha256": "d4032c4f683fa202"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Warning/Warning-03.wav",
+    "duration": "2.97",
+    "sources": "Bear+Tiger+Lion",
+    "pitch_semitones": "0.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "4a97db9cd203d26a"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Angry/Angry-01.wav",
+    "duration": "2.02",
+    "sources": "Tiger+Lion+Bear",
+    "pitch_semitones": "-1.2",
+    "peak_dbfs": "-0.9",
+    "sha256": "d04e1fad68d78674"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Angry/Angry-02.wav",
+    "duration": "2.8",
+    "sources": "Tiger+Lion+Bear",
+    "pitch_semitones": "0",
+    "peak_dbfs": "-0.9",
+    "sha256": "c43b9b5d94ba4de8"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Angry/Angry-03.wav",
+    "duration": "3.78",
+    "sources": "Tiger+Lion+Bear",
+    "pitch_semitones": "1.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "9f607835fc8a6f48"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Battle-cry/Battle-cry-01.wav",
+    "duration": "2.3",
+    "sources": "Lion+Tiger+Bear",
+    "pitch_semitones": "-0.19999999999999996",
+    "peak_dbfs": "-0.9",
+    "sha256": "99f32d612247ed15"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Battle-cry/Battle-cry-02.wav",
+    "duration": "3.2",
+    "sources": "Lion+Tiger+Bear",
+    "pitch_semitones": "1",
+    "peak_dbfs": "-0.9",
+    "sha256": "af788804000986ad"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Battle-cry/Battle-cry-03.wav",
+    "duration": "4.32",
+    "sources": "Lion+Tiger+Bear",
+    "pitch_semitones": "2.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "19eb0723fa3537cc"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Triumphant/Triumphant-01.wav",
+    "duration": "2.16",
+    "sources": "Lion+Sea-lion+Tiger",
+    "pitch_semitones": "0.8",
+    "peak_dbfs": "-0.9",
+    "sha256": "9cdaeb6a81182c49"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Triumphant/Triumphant-02.wav",
+    "duration": "3.0",
+    "sources": "Lion+Sea-lion+Tiger",
+    "pitch_semitones": "2",
+    "peak_dbfs": "-0.9",
+    "sha256": "865348aa483b9456"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Triumphant/Triumphant-03.wav",
+    "duration": "4.05",
+    "sources": "Lion+Sea-lion+Tiger",
+    "pitch_semitones": "3.0",
+    "peak_dbfs": "-0.9",
+    "sha256": "588051216327370a"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Hurt/Hurt-01.wav",
+    "duration": "1.15",
+    "sources": "Badger-snarl+Seal+Walrus-keen",
+    "pitch_semitones": "0.8",
+    "peak_dbfs": "-1.3",
+    "sha256": "82fe0d0df045c2d6"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Hurt/Hurt-02.wav",
+    "duration": "1.6",
+    "sources": "Badger-snarl+Seal+Walrus-keen",
+    "pitch_semitones": "2",
+    "peak_dbfs": "-1.3",
+    "sha256": "5316bb0da8ebaffb"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Hurt/Hurt-03.wav",
+    "duration": "2.16",
+    "sources": "Badger-snarl+Seal+Walrus-keen",
+    "pitch_semitones": "3.0",
+    "peak_dbfs": "-1.3",
+    "sha256": "e7297286bb6deef0"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Sad/Sad-01.wav",
+    "duration": "2.02",
+    "sources": "Walrus-keen+Walrus-groan+Seal",
+    "pitch_semitones": "-4.2",
+    "peak_dbfs": "-1.6",
+    "sha256": "3472de4f9456b83c"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Sad/Sad-02.wav",
+    "duration": "2.8",
+    "sources": "Walrus-keen+Walrus-groan+Seal",
+    "pitch_semitones": "-3",
+    "peak_dbfs": "-1.6",
+    "sha256": "46d767523c02bb9e"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Sad/Sad-03.wav",
+    "duration": "3.78",
+    "sources": "Walrus-keen+Walrus-groan+Seal",
+    "pitch_semitones": "-2.0",
+    "peak_dbfs": "-1.6",
+    "sha256": "14390af3b46ed474"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Grieving/Grieving-01.wav",
+    "duration": "2.88",
+    "sources": "Walrus-groan+Walrus-keen+Bear-cub",
+    "pitch_semitones": "-5.2",
+    "peak_dbfs": "-1.5",
+    "sha256": "2b1439ae90a68b90"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Grieving/Grieving-02.wav",
+    "duration": "4.0",
+    "sources": "Walrus-groan+Walrus-keen+Bear-cub",
+    "pitch_semitones": "-4",
+    "peak_dbfs": "-1.5",
+    "sha256": "fac42b75f574138e"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Grieving/Grieving-03.wav",
+    "duration": "5.4",
+    "sources": "Walrus-groan+Walrus-keen+Bear-cub",
+    "pitch_semitones": "-3.0",
+    "peak_dbfs": "-1.5",
+    "sha256": "0e7a52cdff132505"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Scared/Scared-01.wav",
+    "duration": "1.08",
+    "sources": "Seal+Badger-chatter+Sea-lion",
+    "pitch_semitones": "2.8",
+    "peak_dbfs": "-1.1",
+    "sha256": "5b42a0297c9bbd54"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Scared/Scared-02.wav",
+    "duration": "1.5",
+    "sources": "Seal+Badger-chatter+Sea-lion",
+    "pitch_semitones": "4",
+    "peak_dbfs": "-1.1",
+    "sha256": "ba89ce560b7b0205"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Scared/Scared-03.wav",
+    "duration": "2.02",
+    "sources": "Seal+Badger-chatter+Sea-lion",
+    "pitch_semitones": "5.0",
+    "peak_dbfs": "-1.1",
+    "sha256": "aa873013117246ff"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Exhausted/Exhausted-01.wav",
+    "duration": "1.87",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-5.2",
+    "peak_dbfs": "-1.8",
+    "sha256": "846727a74b136274"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Exhausted/Exhausted-02.wav",
+    "duration": "2.6",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-4",
+    "peak_dbfs": "-1.8",
+    "sha256": "ca279ab01b45ff3e"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Exhausted/Exhausted-03.wav",
+    "duration": "3.51",
+    "sources": "Walrus-groan+Bear+Seal",
+    "pitch_semitones": "-3.0",
+    "peak_dbfs": "-1.8",
+    "sha256": "1646d943de876e4b"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Affectionate/Affectionate-Growly-01.wav",
+    "duration": "2.6",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "e12afd0ff1688b43"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Affectionate/Affectionate-Growly-02.wav",
+    "duration": "3.51",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "8366bddee16ce452"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Content/Content-Growly-01.wav",
+    "duration": "2.4",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "f07a3c928a967cfe"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Content/Content-Growly-02.wav",
+    "duration": "3.24",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "78669783286ed6c6"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Greeting/Greeting-Growly-01.wav",
+    "duration": "1.6",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "52016dbf41d24b6c"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Greeting/Greeting-Growly-02.wav",
+    "duration": "3.53",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "d7c6ab51c716ff12"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Questioning/Questioning-Growly-01.wav",
+    "duration": "2.0",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a71fdd14ff77e01c"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Questioning/Questioning-Growly-02.wav",
+    "duration": "4.37",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "976b598a52c9af06"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Conversational/Conversational-Growly-01.wav",
+    "duration": "3.4",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "e5b7b8458d5dcd44"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Conversational/Conversational-Growly-02.wav",
+    "duration": "7.29",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a6f405198d69f09a"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Agreeing/Agreeing-Growly-01.wav",
+    "duration": "1.8",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "4f832d9602648383"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Agreeing/Agreeing-Growly-02.wav",
+    "duration": "3.95",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "af5c33547865753c"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Confused/Confused-Growly-01.wav",
+    "duration": "2.0",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "d44ac78560696528"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Confused/Confused-Growly-02.wav",
+    "duration": "2.7",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "17e89e6f6ac9e25b"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Amused/Amused-Growly-01.wav",
+    "duration": "1.7",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "0569d016428df2e9"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Amused/Amused-Growly-02.wav",
+    "duration": "2.29",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "18db91d7911578e0"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Laughing/Laughing-Growly-01.wav",
+    "duration": "2.2",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "89f0f381ee6f27df"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Laughing/Laughing-Growly-02.wav",
+    "duration": "2.97",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "c01e7fa3d24e27dd"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Excited/Excited-Growly-01.wav",
+    "duration": "2.2",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "7bc6cdf283a533f8"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Excited/Excited-Growly-02.wav",
+    "duration": "2.97",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a84489aac11244b1"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Surprised/Surprised-Growly-01.wav",
+    "duration": "1.2",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a06ad17baed74428"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Surprised/Surprised-Growly-02.wav",
+    "duration": "1.62",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "0710f4af596768da"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Triumphant/Triumphant-Growly-01.wav",
+    "duration": "3.0",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a0285d578be3335b"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Triumphant/Triumphant-Growly-02.wav",
+    "duration": "4.05",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "4f73610f984a257a"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Hurt/Hurt-Growly-01.wav",
+    "duration": "1.6",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "e2a868262dd265d1"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Hurt/Hurt-Growly-02.wav",
+    "duration": "2.16",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "b44b480de17c312f"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Sad/Sad-Growly-01.wav",
+    "duration": "2.8",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "3e5b7b7a1984955e"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Sad/Sad-Growly-02.wav",
+    "duration": "3.78",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "05dde991507f734d"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Grieving/Grieving-Growly-01.wav",
+    "duration": "4.0",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "60340146adf9b2ad"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Grieving/Grieving-Growly-02.wav",
+    "duration": "5.4",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "cf940d292b933108"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Scared/Scared-Growly-01.wav",
+    "duration": "1.5",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "4ea694520bb4d836"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Scared/Scared-Growly-02.wav",
+    "duration": "2.02",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "167353937c4b0726"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Growly-01",
+    "file": "04-Final-Vocalizations/Exhausted/Exhausted-Growly-01.wav",
+    "duration": "2.6",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "a6c74a21daee88d3"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Growly-02",
+    "file": "04-Final-Vocalizations/Exhausted/Exhausted-Growly-02.wav",
+    "duration": "3.51",
+    "sources": "orig+Bear(-5)+Tiger(-4)+Badger-snarl(-3) throat-flutter",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "eb24cc87cb44b42f"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "1",
+    "file": "04-Final-Vocalizations/Growl/Growl-01.wav",
+    "duration": "3.0",
+    "sources": "V1-06_Growl+Bear+Tiger+Badger-snarl",
+    "pitch_semitones": "0",
+    "peak_dbfs": "-1.0",
+    "sha256": "35100472c3fe047b"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "2",
+    "file": "04-Final-Vocalizations/Growl/Growl-02.wav",
+    "duration": "3.0",
+    "sources": "V1-06_Growl+Bear+Tiger+Badger-snarl",
+    "pitch_semitones": "-2",
+    "peak_dbfs": "-1.0",
+    "sha256": "246936c5127c47ed"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "3",
+    "file": "04-Final-Vocalizations/Growl/Growl-03.wav",
+    "duration": "3.0",
+    "sources": "V1-06_Growl+Bear+Tiger+Badger-snarl",
+    "pitch_semitones": "-4",
+    "peak_dbfs": "-1.0",
+    "sha256": "54206e2d3bf88321"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-01.wav",
+    "duration": 1.93,
+    "sources": "Affectionate-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "276a3334afbcd201"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-02.wav",
+    "duration": 2.6,
+    "sources": "Affectionate-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "e861bc0689c88943"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Affectionate/Affectionate-Kala-Growly-01.wav",
+    "duration": 2.68,
+    "sources": "Affectionate-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "eafbd39eeab88d01"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Content/Content-Kala-01.wav",
+    "duration": 1.78,
+    "sources": "Content-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "676639db744a4117"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Content/Content-Kala-02.wav",
+    "duration": 2.4,
+    "sources": "Content-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "71c5cf642536c50b"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Content/Content-Kala-Growly-01.wav",
+    "duration": 2.47,
+    "sources": "Content-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "cac312d6cb9ffc16"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-01.wav",
+    "duration": 1.19,
+    "sources": "Greeting-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "bcd038e519c0cf0d"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-02.wav",
+    "duration": 1.6,
+    "sources": "Greeting-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "7dbb3cc8148da702"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Greeting/Greeting-Kala-Growly-01.wav",
+    "duration": 1.65,
+    "sources": "Greeting-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "2fb3e73d9b7ca42c"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-01.wav",
+    "duration": 1.48,
+    "sources": "Questioning-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "18cc92b73ff1af06"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-02.wav",
+    "duration": 2.0,
+    "sources": "Questioning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "29bbc537e2eca04d"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Questioning/Questioning-Kala-Growly-01.wav",
+    "duration": 2.06,
+    "sources": "Questioning-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "bfd5f4df51a1e144"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-01.wav",
+    "duration": 2.52,
+    "sources": "Conversational-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "e3cb060b48e27aa9"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-02.wav",
+    "duration": 3.4,
+    "sources": "Conversational-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "f640fac2ae44ab7f"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Conversational/Conversational-Kala-Growly-01.wav",
+    "duration": 3.51,
+    "sources": "Conversational-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "fe4efacaec17e753"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-01.wav",
+    "duration": 1.34,
+    "sources": "Agreeing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "b81d625c836d7c3d"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-02.wav",
+    "duration": 1.8,
+    "sources": "Agreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "3d509121f85f0d79"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Agreeing/Agreeing-Kala-Growly-01.wav",
+    "duration": 1.86,
+    "sources": "Agreeing-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "57a5ffe8f183e78f"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-01.wav",
+    "duration": 1.41,
+    "sources": "Disagreeing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "42ab4969cac5a1d6"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-02.wav",
+    "duration": 1.9,
+    "sources": "Disagreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "6d1bc27d0e00bb7f"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Disagreeing/Disagreeing-Kala-Growly-01.wav",
+    "duration": 1.96,
+    "sources": "Disagreeing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "126a9ccbdea7dd9f"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Confused/Confused-Kala-01.wav",
+    "duration": 1.48,
+    "sources": "Confused-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "3fa75f90c5257520"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Confused/Confused-Kala-02.wav",
+    "duration": 2.0,
+    "sources": "Confused-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "3f49d6ac97864ac8"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Confused/Confused-Kala-Growly-01.wav",
+    "duration": 2.06,
+    "sources": "Confused-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "da49c240ec2f46ac"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Amused/Amused-Kala-01.wav",
+    "duration": 1.26,
+    "sources": "Amused-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "a4e0d69d131c86b1"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Amused/Amused-Kala-02.wav",
+    "duration": 1.7,
+    "sources": "Amused-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "2c7d495501cf793a"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Amused/Amused-Kala-Growly-01.wav",
+    "duration": 1.75,
+    "sources": "Amused-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "aa4b89900958bf0b"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-01.wav",
+    "duration": 1.63,
+    "sources": "Laughing-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "3c9ec004e36111ae"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-02.wav",
+    "duration": 2.2,
+    "sources": "Laughing-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "787096a04c5f1d4e"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Laughing/Laughing-Kala-Growly-01.wav",
+    "duration": 2.27,
+    "sources": "Laughing-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "cea29309cf8e57b8"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Excited/Excited-Kala-01.wav",
+    "duration": 1.63,
+    "sources": "Excited-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "69ac46f607c04832"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Excited/Excited-Kala-02.wav",
+    "duration": 2.2,
+    "sources": "Excited-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "9e9fbbafe71a6ae8"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Excited/Excited-Kala-Growly-01.wav",
+    "duration": 2.27,
+    "sources": "Excited-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "71c7d2edbf72aa9e"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-01.wav",
+    "duration": 0.89,
+    "sources": "Surprised-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "bae4888f60e7c60c"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-02.wav",
+    "duration": 1.2,
+    "sources": "Surprised-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "4a27e7289da9a473"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Surprised/Surprised-Kala-Growly-01.wav",
+    "duration": 1.24,
+    "sources": "Surprised-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "9c6035c455fffef3"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-01.wav",
+    "duration": 1.48,
+    "sources": "Annoyed-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "f9b8256a54b1b478"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-02.wav",
+    "duration": 2.0,
+    "sources": "Annoyed-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "2d6ee06d68032931"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Annoyed/Annoyed-Kala-Growly-01.wav",
+    "duration": 2.06,
+    "sources": "Annoyed-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "0777b3dde1940cc8"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-01.wav",
+    "duration": 1.78,
+    "sources": "Frustrated-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "aee49ed23f216c04"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-02.wav",
+    "duration": 2.4,
+    "sources": "Frustrated-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "cdb67b566d5f8d1b"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Frustrated/Frustrated-Kala-Growly-01.wav",
+    "duration": 2.47,
+    "sources": "Frustrated-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "b1d166b031adea5f"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Warning/Warning-Kala-01.wav",
+    "duration": 1.63,
+    "sources": "Warning-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "db042a12771d089b"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Warning/Warning-Kala-02.wav",
+    "duration": 2.2,
+    "sources": "Warning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "d1b1facd89aa5d12"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Warning/Warning-Kala-Growly-01.wav",
+    "duration": 2.27,
+    "sources": "Warning-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "474b28995d6ecf91"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Angry/Angry-Kala-01.wav",
+    "duration": 2.08,
+    "sources": "Angry-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "37b45e87251cfd8c"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Angry/Angry-Kala-02.wav",
+    "duration": 2.8,
+    "sources": "Angry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "6e857f6ad3ce6e2a"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Angry/Angry-Kala-Growly-01.wav",
+    "duration": 2.89,
+    "sources": "Angry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "9193a131fbc0792c"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-01.wav",
+    "duration": 2.38,
+    "sources": "Battle-cry-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "fcfdbfc4cacfd85b"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-02.wav",
+    "duration": 3.12,
+    "sources": "Battle-cry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "7f2e370e46a24bae"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Battle-cry/Battle-cry-Kala-Growly-01.wav",
+    "duration": 3.22,
+    "sources": "Battle-cry-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "d1421d91bb1dd331"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-01.wav",
+    "duration": 2.23,
+    "sources": "Triumphant-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "dad7e6bc611dc5a2"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-02.wav",
+    "duration": 3.0,
+    "sources": "Triumphant-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "67e4cc0328c75137"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Triumphant/Triumphant-Kala-Growly-01.wav",
+    "duration": 3.09,
+    "sources": "Triumphant-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "09e6b9980c68fa2d"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-01.wav",
+    "duration": 1.19,
+    "sources": "Hurt-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "9282752269433cbb"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-02.wav",
+    "duration": 1.6,
+    "sources": "Hurt-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "ede37e8ecf6a7ef4"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Hurt/Hurt-Kala-Growly-01.wav",
+    "duration": 1.65,
+    "sources": "Hurt-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "33d44a6e61c7a32e"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Sad/Sad-Kala-01.wav",
+    "duration": 2.08,
+    "sources": "Sad-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "a6678c890fcb117e"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Sad/Sad-Kala-02.wav",
+    "duration": 2.8,
+    "sources": "Sad-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "bdb33a9e30df38fc"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Sad/Sad-Kala-Growly-01.wav",
+    "duration": 2.89,
+    "sources": "Sad-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "393483c4cd8a9246"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-01.wav",
+    "duration": 2.97,
+    "sources": "Grieving-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "3cbc6fd5f3ad3773"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-02.wav",
+    "duration": 4.0,
+    "sources": "Grieving-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "626de9650387c906"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Grieving/Grieving-Kala-Growly-01.wav",
+    "duration": 4.12,
+    "sources": "Grieving-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "c080edeed4803cd5"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Scared/Scared-Kala-01.wav",
+    "duration": 1.11,
+    "sources": "Scared-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "359b66f43d9c51d7"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Scared/Scared-Kala-02.wav",
+    "duration": 1.5,
+    "sources": "Scared-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "629a330045f06256"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Scared/Scared-Kala-Growly-01.wav",
+    "duration": 1.55,
+    "sources": "Scared-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "54b57f767956ba5c"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-01.wav",
+    "duration": 1.93,
+    "sources": "Exhausted-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "280d89e35b943c23"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-02.wav",
+    "duration": 2.6,
+    "sources": "Exhausted-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "f8e7730c5fe8b9bc"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Exhausted/Exhausted-Kala-Growly-01.wav",
+    "duration": 2.68,
+    "sources": "Exhausted-Growly-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "10789a54c8f7fec3"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Kala-01",
+    "file": "04-Final-Vocalizations/Kala/Growl/Growl-Kala-01.wav",
+    "duration": 3.09,
+    "sources": "Growl-01.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.0,
+    "peak_dbfs": -1.9,
+    "sha256": "aef2bcfe973c5e65"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Kala-02",
+    "file": "04-Final-Vocalizations/Kala/Growl/Growl-Kala-02.wav",
+    "duration": 3.0,
+    "sources": "Growl-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat",
+    "pitch_semitones": 4.7,
+    "peak_dbfs": -1.9,
+    "sha256": "179052b4045d4c49"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Kala-Growly-01",
+    "file": "04-Final-Vocalizations/Kala/Growl/Growl-Kala-Growly-01.wav",
+    "duration": 3.09,
+    "sources": "Growl-02.wav rubberband wife higher/softer +4st formant-preserved lowpass5.2k soft-sat growly-source",
+    "pitch_semitones": 3.2,
+    "peak_dbfs": -1.6,
+    "sha256": "ba5ef0e40ea8038c"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-01.wav",
+    "duration": 1.77,
+    "sources": "Affectionate-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "9a2098463d01ac57"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-02.wav",
+    "duration": 2.38,
+    "sources": "Affectionate-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "bafcc102fc3e5f10"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Affectionate/Affectionate-Tikka-Growly-01.wav",
+    "duration": 2.45,
+    "sources": "Affectionate-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "0f3b1c6b74ca2d20"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Content/Content-Tikka-01.wav",
+    "duration": 1.63,
+    "sources": "Content-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "721bd4f4f31e364f"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Content/Content-Tikka-02.wav",
+    "duration": 2.2,
+    "sources": "Content-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "625708684cf7eb13"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Content/Content-Tikka-Growly-01.wav",
+    "duration": 2.26,
+    "sources": "Content-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "90ea6c09f80e4f28"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-01.wav",
+    "duration": 1.09,
+    "sources": "Greeting-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "601fa43ebfdd1ea3"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-02.wav",
+    "duration": 1.47,
+    "sources": "Greeting-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "784509e4619b46ac"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Greeting/Greeting-Tikka-Growly-01.wav",
+    "duration": 1.51,
+    "sources": "Greeting-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "bea384b53138f499"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-01.wav",
+    "duration": 1.36,
+    "sources": "Questioning-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "875498e81276f08a"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-02.wav",
+    "duration": 1.83,
+    "sources": "Questioning-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "a93ed36f7412407d"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Questioning/Questioning-Tikka-Growly-01.wav",
+    "duration": 1.89,
+    "sources": "Questioning-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "ba06d96bbbc9c464"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-01.wav",
+    "duration": 2.31,
+    "sources": "Conversational-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "e72d53d098963eeb"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-02.wav",
+    "duration": 3.11,
+    "sources": "Conversational-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "bbda63ec471c9380"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Conversational/Conversational-Tikka-Growly-01.wav",
+    "duration": 3.21,
+    "sources": "Conversational-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "05232e7f4819a95e"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-01.wav",
+    "duration": 1.22,
+    "sources": "Agreeing-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "168fa8a4ea29e60b"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-02.wav",
+    "duration": 1.65,
+    "sources": "Agreeing-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "8a0877f15de2b5d8"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Agreeing/Agreeing-Tikka-Growly-01.wav",
+    "duration": 1.7,
+    "sources": "Agreeing-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "956837fdddb4af43"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-01.wav",
+    "duration": 1.29,
+    "sources": "Disagreeing-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "1ee576dc083902d1"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-02.wav",
+    "duration": 1.74,
+    "sources": "Disagreeing-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "f75efd5837dd48b3"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Disagreeing/Disagreeing-Tikka-Growly-01.wav",
+    "duration": 1.79,
+    "sources": "Disagreeing-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "bd8628f11b6c4cb5"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-01.wav",
+    "duration": 1.36,
+    "sources": "Confused-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "264508b73e447e8f"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-02.wav",
+    "duration": 1.83,
+    "sources": "Confused-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "a1144c787a4e8845"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Confused/Confused-Tikka-Growly-01.wav",
+    "duration": 1.89,
+    "sources": "Confused-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "fc8fbaf59ca0517e"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-01.wav",
+    "duration": 1.15,
+    "sources": "Amused-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "eb6186b248934146"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-02.wav",
+    "duration": 1.56,
+    "sources": "Amused-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "e0639e2ae959d12a"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Amused/Amused-Tikka-Growly-01.wav",
+    "duration": 1.6,
+    "sources": "Amused-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "80914483ee186a42"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-01.wav",
+    "duration": 1.49,
+    "sources": "Laughing-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "8da15da444deb298"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-02.wav",
+    "duration": 2.02,
+    "sources": "Laughing-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "4ed567c0fe83b030"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Laughing/Laughing-Tikka-Growly-01.wav",
+    "duration": 2.08,
+    "sources": "Laughing-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "020fd19c30c23218"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-01.wav",
+    "duration": 1.49,
+    "sources": "Excited-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "e623f48f023ef04d"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-02.wav",
+    "duration": 2.02,
+    "sources": "Excited-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "13aaa4929dfd557f"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Excited/Excited-Tikka-Growly-01.wav",
+    "duration": 2.08,
+    "sources": "Excited-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "a7b1ae1e8db85fe0"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-01.wav",
+    "duration": 0.82,
+    "sources": "Surprised-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "363a2903da097bdc"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-02.wav",
+    "duration": 1.1,
+    "sources": "Surprised-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "b5304ad1484a14fa"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Surprised/Surprised-Tikka-Growly-01.wav",
+    "duration": 1.13,
+    "sources": "Surprised-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "9dc34a418001427d"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-01.wav",
+    "duration": 1.36,
+    "sources": "Annoyed-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "0dbc48532a401b9d"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-02.wav",
+    "duration": 1.83,
+    "sources": "Annoyed-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "2df6616aa5277f78"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Annoyed/Annoyed-Tikka-Growly-01.wav",
+    "duration": 1.89,
+    "sources": "Annoyed-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "6964e7edde95b449"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-01.wav",
+    "duration": 1.63,
+    "sources": "Frustrated-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "f4d8df94450e391b"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-02.wav",
+    "duration": 2.2,
+    "sources": "Frustrated-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "7432d460d1cd260f"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Frustrated/Frustrated-Tikka-Growly-01.wav",
+    "duration": 2.26,
+    "sources": "Frustrated-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "503b693087891717"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-01.wav",
+    "duration": 1.49,
+    "sources": "Warning-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "1d38571ad321fdbc"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-02.wav",
+    "duration": 2.02,
+    "sources": "Warning-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "10508abbdc88d228"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Warning/Warning-Tikka-Growly-01.wav",
+    "duration": 2.08,
+    "sources": "Warning-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "65ed8df03a847844"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-01.wav",
+    "duration": 1.9,
+    "sources": "Angry-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "33ff21a700ffb7b7"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-02.wav",
+    "duration": 2.56,
+    "sources": "Angry-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "8c2b178e6205520a"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Angry/Angry-Tikka-Growly-01.wav",
+    "duration": 2.64,
+    "sources": "Angry-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "119aab27cc468462"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-01.wav",
+    "duration": 2.17,
+    "sources": "Battle-cry-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "0487f27ffa9e0ec7"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-02.wav",
+    "duration": 2.86,
+    "sources": "Battle-cry-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "caccc35601b2b3c7"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Battle-cry/Battle-cry-Tikka-Growly-01.wav",
+    "duration": 2.95,
+    "sources": "Battle-cry-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "ad4cc5be9af4faa8"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-01.wav",
+    "duration": 2.04,
+    "sources": "Triumphant-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "2e6df3f1d1016bf8"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-02.wav",
+    "duration": 2.75,
+    "sources": "Triumphant-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "0afc34786370109a"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Triumphant/Triumphant-Tikka-Growly-01.wav",
+    "duration": 2.83,
+    "sources": "Triumphant-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "31a27166f5947625"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-01.wav",
+    "duration": 1.09,
+    "sources": "Hurt-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "1a49c0759766b4a6"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-02.wav",
+    "duration": 1.47,
+    "sources": "Hurt-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "902ece65cf023629"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Hurt/Hurt-Tikka-Growly-01.wav",
+    "duration": 1.51,
+    "sources": "Hurt-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "dbae6812195e91df"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-01.wav",
+    "duration": 1.9,
+    "sources": "Sad-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "f6820760e5676e2a"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-02.wav",
+    "duration": 2.56,
+    "sources": "Sad-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "af38484380dee100"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Sad/Sad-Tikka-Growly-01.wav",
+    "duration": 2.64,
+    "sources": "Sad-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "137e93652b8df15a"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-01.wav",
+    "duration": 2.72,
+    "sources": "Grieving-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "6c3e22bde6d42204"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-02.wav",
+    "duration": 3.66,
+    "sources": "Grieving-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "d057d856dac01133"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Grieving/Grieving-Tikka-Growly-01.wav",
+    "duration": 3.77,
+    "sources": "Grieving-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "55c4586d7d9ec580"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-01.wav",
+    "duration": 1.02,
+    "sources": "Scared-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "698d3852aa900b27"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-02.wav",
+    "duration": 1.37,
+    "sources": "Scared-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "ebb73bec99a59413"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Scared/Scared-Tikka-Growly-01.wav",
+    "duration": 1.42,
+    "sources": "Scared-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "9f630c0c0722c402"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-01.wav",
+    "duration": 1.77,
+    "sources": "Exhausted-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "ba4e37687271d9e9"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-02.wav",
+    "duration": 2.38,
+    "sources": "Exhausted-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "1cb816266c2e5f64"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Exhausted/Exhausted-Tikka-Growly-01.wav",
+    "duration": 2.45,
+    "sources": "Exhausted-Growly-01.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "e442c6b9b7858b60"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Tikka-01",
+    "file": "04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-01.wav",
+    "duration": 2.83,
+    "sources": "Growl-01.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.0,
+    "peak_dbfs": -1.3,
+    "sha256": "f1688b8cfaaac85b"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Tikka-02",
+    "file": "04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-02.wav",
+    "duration": 2.75,
+    "sources": "Growl-02.wav rubberband teen +6st brighter tempo1.06",
+    "pitch_semitones": 6.7,
+    "peak_dbfs": -1.3,
+    "sha256": "a6db52f3526c66e4"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Tikka-Growly-01",
+    "file": "04-Final-Vocalizations/Tikka/Growl/Growl-Tikka-Growly-01.wav",
+    "duration": 2.83,
+    "sources": "Growl-02.wav rubberband teen +6st brighter tempo1.06 growly-source",
+    "pitch_semitones": 5.2,
+    "peak_dbfs": -1.0,
+    "sha256": "ef4b45e85e13b46f"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-01.wav",
+    "duration": 1.56,
+    "sources": "Affectionate-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "c4b0a05bb40236ec"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-02.wav",
+    "duration": 2.1,
+    "sources": "Affectionate-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "6def8718a6f19ee1"
+  },
+  {
+    "emotion": "Affectionate",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Affectionate/Affectionate-Nib-Growly-01.wav",
+    "duration": 2.17,
+    "sources": "Affectionate-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "90bf1f45d310f6f6"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Content/Content-Nib-01.wav",
+    "duration": 1.44,
+    "sources": "Content-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "d5dd1ffd601391aa"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Content/Content-Nib-02.wav",
+    "duration": 1.94,
+    "sources": "Content-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "7cf21f0c4cef57bb"
+  },
+  {
+    "emotion": "Content",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Content/Content-Nib-Growly-01.wav",
+    "duration": 2.0,
+    "sources": "Content-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "9f7bfd1869419e77"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-01.wav",
+    "duration": 0.96,
+    "sources": "Greeting-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "39764c8006512c1b"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-02.wav",
+    "duration": 1.29,
+    "sources": "Greeting-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "2c23f3dfbd2abd87"
+  },
+  {
+    "emotion": "Greeting",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Greeting/Greeting-Nib-Growly-01.wav",
+    "duration": 1.33,
+    "sources": "Greeting-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "09853060ef93799c"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-01.wav",
+    "duration": 1.2,
+    "sources": "Questioning-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "91d046c33adba69b"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-02.wav",
+    "duration": 1.62,
+    "sources": "Questioning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "647689311eb45879"
+  },
+  {
+    "emotion": "Questioning",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Questioning/Questioning-Nib-Growly-01.wav",
+    "duration": 1.67,
+    "sources": "Questioning-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "c5e9a61fb9b0d670"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-01.wav",
+    "duration": 2.04,
+    "sources": "Conversational-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "f0a0f123e1152d1a"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-02.wav",
+    "duration": 2.75,
+    "sources": "Conversational-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "c206fd5b0e4c9e4f"
+  },
+  {
+    "emotion": "Conversational",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Conversational/Conversational-Nib-Growly-01.wav",
+    "duration": 2.83,
+    "sources": "Conversational-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "177196c87ca4cc38"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-01.wav",
+    "duration": 1.08,
+    "sources": "Agreeing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "4541c055d0e0556b"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-02.wav",
+    "duration": 1.46,
+    "sources": "Agreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "6e15c4eb743c7412"
+  },
+  {
+    "emotion": "Agreeing",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Agreeing/Agreeing-Nib-Growly-01.wav",
+    "duration": 1.5,
+    "sources": "Agreeing-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "5c6d419c8d1ba47b"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-01.wav",
+    "duration": 1.14,
+    "sources": "Disagreeing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "6237ed5b28c04484"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-02.wav",
+    "duration": 1.54,
+    "sources": "Disagreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "22cf63b56fff4235"
+  },
+  {
+    "emotion": "Disagreeing",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Disagreeing/Disagreeing-Nib-Growly-01.wav",
+    "duration": 1.58,
+    "sources": "Disagreeing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "19590dabf6ee9527"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Confused/Confused-Nib-01.wav",
+    "duration": 1.2,
+    "sources": "Confused-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "00e478d6b290ba0d"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Confused/Confused-Nib-02.wav",
+    "duration": 1.62,
+    "sources": "Confused-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "b1cbaa36cc068e41"
+  },
+  {
+    "emotion": "Confused",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Confused/Confused-Nib-Growly-01.wav",
+    "duration": 1.67,
+    "sources": "Confused-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "55cc356a101795ea"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Amused/Amused-Nib-01.wav",
+    "duration": 1.02,
+    "sources": "Amused-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "d27450823e67b9ca"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Amused/Amused-Nib-02.wav",
+    "duration": 1.38,
+    "sources": "Amused-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "f8157adfe510f7f6"
+  },
+  {
+    "emotion": "Amused",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Amused/Amused-Nib-Growly-01.wav",
+    "duration": 1.42,
+    "sources": "Amused-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "4da1a41bebd9c6a8"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-01.wav",
+    "duration": 1.32,
+    "sources": "Laughing-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "b4fa72bf28edee20"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-02.wav",
+    "duration": 1.78,
+    "sources": "Laughing-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "7c32a09439d169f7"
+  },
+  {
+    "emotion": "Laughing",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Laughing/Laughing-Nib-Growly-01.wav",
+    "duration": 1.83,
+    "sources": "Laughing-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "3480db44c2f8c4ed"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Excited/Excited-Nib-01.wav",
+    "duration": 1.32,
+    "sources": "Excited-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "14b53de9818f0776"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Excited/Excited-Nib-02.wav",
+    "duration": 1.78,
+    "sources": "Excited-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "d944f5b70b1247bd"
+  },
+  {
+    "emotion": "Excited",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Excited/Excited-Nib-Growly-01.wav",
+    "duration": 1.83,
+    "sources": "Excited-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "7d42fc9bfd4c7f83"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-01.wav",
+    "duration": 0.72,
+    "sources": "Surprised-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "3ace53868f71f593"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-02.wav",
+    "duration": 0.97,
+    "sources": "Surprised-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "271da724bf759249"
+  },
+  {
+    "emotion": "Surprised",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Surprised/Surprised-Nib-Growly-01.wav",
+    "duration": 1.0,
+    "sources": "Surprised-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "be48eede2b072fd8"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-01.wav",
+    "duration": 1.2,
+    "sources": "Annoyed-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "32cd2d65f233e2fc"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-02.wav",
+    "duration": 1.62,
+    "sources": "Annoyed-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "2b746a50e9c3cb93"
+  },
+  {
+    "emotion": "Annoyed",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Annoyed/Annoyed-Nib-Growly-01.wav",
+    "duration": 1.67,
+    "sources": "Annoyed-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "fcde0196d0451af9"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-01.wav",
+    "duration": 1.44,
+    "sources": "Frustrated-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "c5e95685310d197e"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-02.wav",
+    "duration": 1.94,
+    "sources": "Frustrated-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "d08206baf45154a9"
+  },
+  {
+    "emotion": "Frustrated",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Frustrated/Frustrated-Nib-Growly-01.wav",
+    "duration": 2.0,
+    "sources": "Frustrated-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "b16a3e36c06c3d51"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Warning/Warning-Nib-01.wav",
+    "duration": 1.32,
+    "sources": "Warning-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "50799b48cd6c0ba3"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Warning/Warning-Nib-02.wav",
+    "duration": 1.78,
+    "sources": "Warning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "38fb7bc85fec30c0"
+  },
+  {
+    "emotion": "Warning",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Warning/Warning-Nib-Growly-01.wav",
+    "duration": 1.83,
+    "sources": "Warning-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "43fd5eb0eb397d17"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Angry/Angry-Nib-01.wav",
+    "duration": 1.68,
+    "sources": "Angry-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "9d77c27316ca8bfd"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Angry/Angry-Nib-02.wav",
+    "duration": 2.27,
+    "sources": "Angry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "73a2b5f81ac5ac68"
+  },
+  {
+    "emotion": "Angry",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Angry/Angry-Nib-Growly-01.wav",
+    "duration": 2.33,
+    "sources": "Angry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "1eab770b5964545c"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-01.wav",
+    "duration": 1.92,
+    "sources": "Battle-cry-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "05e586d0252464e6"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-02.wav",
+    "duration": 2.53,
+    "sources": "Battle-cry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "de0f6a872a514691"
+  },
+  {
+    "emotion": "Battle-cry",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Battle-cry/Battle-cry-Nib-Growly-01.wav",
+    "duration": 2.6,
+    "sources": "Battle-cry-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "c5c0ea9bca40251b"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-01.wav",
+    "duration": 1.8,
+    "sources": "Triumphant-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "8787ad46f6814fc3"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-02.wav",
+    "duration": 2.43,
+    "sources": "Triumphant-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "e1905a5dd993c547"
+  },
+  {
+    "emotion": "Triumphant",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Triumphant/Triumphant-Nib-Growly-01.wav",
+    "duration": 2.5,
+    "sources": "Triumphant-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "5bacdf6768a42730"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-01.wav",
+    "duration": 0.96,
+    "sources": "Hurt-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "b26a506928c75a05"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-02.wav",
+    "duration": 1.29,
+    "sources": "Hurt-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "f15756235a85fb29"
+  },
+  {
+    "emotion": "Hurt",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Hurt/Hurt-Nib-Growly-01.wav",
+    "duration": 1.33,
+    "sources": "Hurt-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "19e8e3e23e857946"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Sad/Sad-Nib-01.wav",
+    "duration": 1.68,
+    "sources": "Sad-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "f1598e4571817ec6"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Sad/Sad-Nib-02.wav",
+    "duration": 2.27,
+    "sources": "Sad-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "eaf24a74c13272cf"
+  },
+  {
+    "emotion": "Sad",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Sad/Sad-Nib-Growly-01.wav",
+    "duration": 2.33,
+    "sources": "Sad-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "bc97e8677ad9d362"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-01.wav",
+    "duration": 2.4,
+    "sources": "Grieving-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "06d1c9cae3f7cd54"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-02.wav",
+    "duration": 3.24,
+    "sources": "Grieving-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "9bbff67f0ea33eb8"
+  },
+  {
+    "emotion": "Grieving",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Grieving/Grieving-Nib-Growly-01.wav",
+    "duration": 3.33,
+    "sources": "Grieving-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "55ff3f04369d79f8"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Scared/Scared-Nib-01.wav",
+    "duration": 0.9,
+    "sources": "Scared-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "11b671389943be2c"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Scared/Scared-Nib-02.wav",
+    "duration": 1.21,
+    "sources": "Scared-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "07fc5124c1429dec"
+  },
+  {
+    "emotion": "Scared",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Scared/Scared-Nib-Growly-01.wav",
+    "duration": 1.25,
+    "sources": "Scared-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "2c9da7240774e515"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-01.wav",
+    "duration": 1.56,
+    "sources": "Exhausted-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "b80e798a89704262"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-02.wav",
+    "duration": 2.1,
+    "sources": "Exhausted-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "7d289172bb2508e1"
+  },
+  {
+    "emotion": "Exhausted",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Exhausted/Exhausted-Nib-Growly-01.wav",
+    "duration": 2.17,
+    "sources": "Exhausted-Growly-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "bca2bcbe84566e33"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Nib-01",
+    "file": "04-Final-Vocalizations/Nib/Growl/Growl-Nib-01.wav",
+    "duration": 2.5,
+    "sources": "Growl-01.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.0,
+    "peak_dbfs": -1.5,
+    "sha256": "211e5247615643b7"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Nib-02",
+    "file": "04-Final-Vocalizations/Nib/Growl/Growl-Nib-02.wav",
+    "duration": 2.43,
+    "sources": "Growl-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter",
+    "pitch_semitones": 8.7,
+    "peak_dbfs": -1.5,
+    "sha256": "c8c60bb6de75abcd"
+  },
+  {
+    "emotion": "Growl",
+    "variation": "Nib-Growly-01",
+    "file": "04-Final-Vocalizations/Nib/Growl/Growl-Nib-Growly-01.wav",
+    "duration": 2.5,
+    "sources": "Growl-02.wav rubberband kid +8st formant-shifted tempo1.20 shorter growly-source",
+    "pitch_semitones": 7.2,
+    "peak_dbfs": -1.2,
+    "sha256": "f3dcc133c0ed45a7"
+  }
+]

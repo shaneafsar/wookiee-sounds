@@ -1,0 +1,1108 @@
+Warning: -c/--config for model_reasoning_effort is deprecated. Use --effort <LEVEL>.
+Reading additional input from stdin. Close stdin to start the turn.
+OpenAI Codex v0.180.0
+--------
+workdir: /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2c05a-52c4-7963-88dd-6bf1ab867b7a
+--------
+user
+Review 06-Scripts/build_library.py and V1 Index/Readme for Wookiee vocal library. Do not edit finals yet. Write CODEX-REVIEW.md with model line, acoustic targets, emotion mapping improvements, risks artifacts, QC checks. Verify 23 emotions x3 plan.
+codex
+I’ll read the build script and V1 documentation, then check the 23-by-3 plan against the files on disk. I’ll keep all changes in `CODEX-REVIEW.md`.
+exec
+/bin/bash -lc "pwd; ls -la; find . -iname 'AGENTS.md' -o -iname '*readme*' -o -iname '*index*' -o -name 'build_library.py'; git status --short" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ exited 128 in 0ms:
+/home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+total 4
+drwxrws--- 1 root root 262 Dec 29 05:51 .
+drwxrws--- 1 root root  64 Dec 29 05:50 ..
+drwxrws--- 1 root root  28 Dec 29 05:50 00-Existing-V1
+drwxrws--- 1 root root   0 Dec 29 05:50 01-References
+drwxrws--- 1 root root  72 Dec 29 05:50 02-Raw-Animals
+drwxrws--- 1 root root 332 Dec 29 05:51 03-Processed-Sources
+drwxrws--- 1 root root 158 Dec 29 05:51 04-Final-Vocalizations
+drwxrws--- 1 root root   0 Dec 29 05:50 05-Previews
+drwxrws--- 1 root root  32 Dec 29 05:51 06-Scripts
+drwxrws--- 1 root root   0 Dec 29 05:50 07-Metadata
+-rw-rw---- 1 root root 855 Dec 29 05:51 codex-review.log
+./00-Existing-V1/Wookiee-Sounds/Readme.txt
+./00-Existing-V1/Wookiee-Sounds/Index.csv
+./06-Scripts/build_library.py
+fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+exec
+/bin/bash -lc 'cat codex-review.log; wc -l 06-Scripts/build_library.py 00-Existing-V1/Wookiee-Sounds/{Readme.txt,Index.csv}; cat -n 06-Scripts/build_library.py; cat 00-Existing-V1/Wookiee-Sounds/{Readme.txt,Index.csv}' in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 0ms:
+Warning: -c/--config for model_reasoning_effort is deprecated. Use --effort <LEVEL>.
+Reading additional input from stdin. Close stdin to start the turn.
+OpenAI Codex v0.180.0
+--------
+workdir: /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+reasoning summaries: none
+session id: 01a2c05a-52c4-7963-88dd-6bf1ab867b7a
+--------
+user
+Review 06-Scripts/build_library.py and V1 Index/Readme for Wookiee vocal library. Do not edit finals yet. Write CODEX-REVIEW.md with model line, acoustic targets, emotion mapping improvements, risks artifacts, QC checks. Verify 23 emotions x3 plan.
+codex
+I’ll read the build script and V1 documentation, then check the 23-by-3 plan against the files on disk. I’ll keep all changes in `CODEX-REVIEW.md`.
+exec
+/bin/bash -lc "pwd; ls -la; find . -iname 'AGENTS.md' -o -iname '*readme*' -o -iname '*index*' -o -name 'build_library.py'; git status --short" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ exited 128 in 0ms:
+/home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+total 4
+drwxrws--- 1 root root 262 Dec 29 05:51 .
+drwxrws--- 1 root root  64 Dec 29 05:50 ..
+drwxrws--- 1 root root  28 Dec 29 05:50 00-Existing-V1
+drwxrws--- 1 root root   0 Dec 29 05:50 01-References
+drwxrws--- 1 root root  72 Dec 29 05:50 02-Raw-Animals
+drwxrws--- 1 root root 332 Dec 29 05:51 03-Processed-Sources
+drwxrws--- 1 root root 158 Dec 29 05:51 04-Final-Vocalizations
+drwxrws--- 1 root root   0 Dec 29 05:50 05-Previews
+drwxrws--- 1 root root  32 Dec 29 05:51 06-Scripts
+drwxrws--- 1 root root   0 Dec 29 05:50 07-Metadata
+-rw-rw---- 1 root root 855 Dec 29 05:51 codex-review.log
+./00-Existing-V1/Wookiee-Sounds/Readme.txt
+./00-Existing-V1/Wookiee-Sounds/Index.csv
+./06-Scripts/build_library.py
+fatal: not a git repository (or any parent up to mount point /home)
+Stopping at filesystem boundary (GIT_DISCOVERY_ACROSS_FILESYSTEM not set).
+
+  87 06-Scripts/build_library.py
+   4 00-Existing-V1/Wookiee-Sounds/Readme.txt
+  13 00-Existing-V1/Wookiee-Sounds/Index.csv
+ 104 total
+     1	#!/usr/bin/env python3
+     2	import os, json, csv, math, hashlib, subprocess, random
+     3	from pathlib import Path
+     4	import numpy as np
+     5	from scipy.io import wavfile
+     6	from scipy.signal import butter, sosfilt, resample_poly
+     7	ROOT=Path(__file__).resolve().parents[1]; SR=48000; rng=np.random.default_rng(42)
+     8	def load(p):
+     9	    # decode any via ffmpeg to wav temp in memory file
+    10	    tmp=ROOT/'03-Processed-Sources'/('_tmp.wav')
+    11	    subprocess.run(['ffmpeg','-y','-v','error','-i',str(p),'-ac','1','-ar',str(SR),str(tmp)],check=True)
+    12	    sr,x=wavfile.read(tmp); x=x.astype(np.float64)
+    13	    if x.max()>1.5: x/=32768
+    14	    return x
+    15	def save(p,x):
+    16	    p.parent.mkdir(parents=True,exist_ok=True)
+    17	    x=np.clip(x,-0.98,0.98); wavfile.write(p,SR,(x*8388607).astype(np.int32)[:,:,None][:,:,0] if False else (x*2147483647).astype(np.int32))
+    18	    # rewrite 24-bit via ffmpeg
+    19	    tmp=str(p)+'.tmp.wav'; os.rename(p,tmp)
+    20	    subprocess.run(['ffmpeg','-y','-v','error','-i',tmp,'-ac','1','-ar',str(SR),'-c:a','pcm_s24le',str(p)],check=True); os.remove(tmp)
+    21	def pitch(x,semitones):
+    22	    if abs(semitones)<0.01: return x.copy()
+    23	    # resample playback rate then duration restore via linear interp (formant-ish shift)
+    24	    f=2**(semitones/12); idx=np.arange(0,len(x),f); y=np.interp(idx,np.arange(len(x)),x)
+    25	    # stretch back partially 70%
+    26	    target=int(len(x)*(0.3+0.7/f)); idx=np.linspace(0,len(y)-1,target); return np.interp(idx,np.arange(len(y)),y)
+    27	def trim(x,dur,start_frac=0):
+    28	    n=int(dur*SR); s=int(start_frac*max(0,len(x)-n)); y=x[s:s+n]
+    29	    if len(y)<n: y=np.pad(y,(0,n-len(y)),mode='reflect')
+    30	    return y
+    31	def env(x,attack=.08,release=.25):
+    32	    n=len(x); e=np.ones(n); a=int(attack*SR); r=int(release*SR)
+    33	    e[:a]=np.linspace(0,1,a)**1.5; e[-r:]=np.linspace(1,0,r)**1.5; return x*e
+    34	def flutter(x,rate=11,depth=.12):
+    35	    t=np.arange(len(x))/SR; return x*(1-depth/2+depth*(0.5+0.5*np.sin(2*np.pi*rate*t+np.sin(2*np.pi*1.7*t))))
+    36	def filt(x,lo=70,hi=6500):
+    37	    sos=butter(2,[lo,hi],btype='bandpass',fs=SR,output='sos'); return sosfilt(sos,x)
+    38	def crossfade(a,b,at=.55,fade=.35):
+    39	    n=max(len(a),len(b)); a=np.pad(a,(0,n-len(a))); b=np.pad(b,(0,n-len(b)))
+    40	    c=int(at*n); f=int(fade*SR); w=np.zeros(n); w[c+f//2:]=1; w[c-f//2:c+f//2]=np.linspace(0,1,f)
+    41	    w=0.5-0.5*np.cos(np.pi*w); return a*(1-w)+b*w
+    42	def norm(x,peak=.88):
+    43	    m=np.max(np.abs(x)) or 1; return x/m*peak
+    44	# sources
+    45	v1=ROOT/'00-Existing-V1/Wookiee-Sounds'
+    46	src={}
+    47	for p in (v1/'Sources').glob('*.wav'): src[p.stem]=load(p)
+    48	for p in (ROOT/'02-Raw-Animals').glob('*.ogg'): src[p.stem]=load(p)
+    49	calls={p.stem:load(p) for p in (v1/'Calls').glob('*.wav')}
+    50	refs={p.stem:load(p) for p in (v1/'Reference-Takes').glob('*.wav')}
+    51	# processed sources
+    52	for k,x in src.items(): save(ROOT/f'03-Processed-Sources/{k}.wav',norm(env(filt(x),.03,.08),.9))
+    53	EMOTIONS={
+    54	'Affectionate':(['Bear-cub','Seal','Walrus-groan'],-2,2.6,.65),'Content':(['Walrus-groan','Bear-cub','Bear'],-3,2.4,.55),
+    55	'Greeting':(['Bear','Sea-lion','Bear-cub'],0,1.6,.8),'Questioning':(['Bear','Sea-lion','Seal'],2,2.0,.85),
+    56	'Conversational':(['Bear','Seal','Sea-lion'],-1,3.4,.7),'Agreeing':(['Walrus-groan','Bear','Seal'],-2,1.8,.6),
+    57	'Disagreeing':(['Bear','Badger-snarl','Walrus-groan'],1,1.9,.75),'Confused':(['Seal','Sea-lion','Bear-cub'],3,2.0,.8),
+    58	'Amused':(['Badger-chatter','Sea-lion','Bear-cub'],2,1.7,.9),'Laughing':(['Badger-chatter','Sea-lion','Seal'],1,2.2,1.0),
+    59	'Excited':(['Badger-chatter','Sea-lion','Bear-cub'],3,2.2,1.0),'Surprised':(['Sea-lion','Badger-chatter','Seal'],4,1.2,1.0),
+    60	'Annoyed':(['Bear','Badger-snarl','Tiger'],0,2.0,.85),'Frustrated':(['Badger-snarl','Bear','Lion'],1,2.4,.95),
+    61	'Warning':(['Bear','Tiger','Lion'],-1,2.2,1.0),'Angry':(['Tiger','Lion','Bear'],0,2.8,1.0),
+    62	'Battle-cry':(['Lion','Tiger','Bear'],1,3.2,1.0),'Triumphant':(['Lion','Sea-lion','Tiger'],2,3.0,1.0),
+    63	'Hurt':(['Badger-snarl','Seal','Walrus-keen'],2,1.6,.8),'Sad':(['Walrus-keen','Walrus-groan','Seal'],-3,2.8,.6),
+    64	'Grieving':(['Walrus-groan','Walrus-keen','Bear-cub'],-4,4.0,.65),'Scared':(['Seal','Badger-chatter','Sea-lion'],4,1.5,.9),
+    65	'Exhausted':(['Walrus-groan','Bear','Seal'],-4,2.6,.5)}
+    66	rows=[]
+    67	for emo,(names,base_pitch,dur,amp) in EMOTIONS.items():
+    68	 for v in range(1,4):
+    69	    d=dur*[0.72,1.0,1.35][v-1]; p=base_pitch+[-1.2,0,1.0][v-1]
+    70	    a=trim(pitch(src[names[0]],p),d,0.05*v); b=trim(pitch(src[names[1]],p+1),d,0.1*v); c=trim(pitch(src[names[2]],p-1),d,0.03*v)
+    71	    x=crossfade(a,b,at=.45+.08*v,fade=.45); x=0.82*x+0.35*c  # continuous foundation
+    72	    # conversational longer: add second phrase
+    73	    if v==3 and emo in ('Conversational','Greeting','Questioning','Agreeing'):
+    74	        y=trim(pitch(src[names[1]],p+2),d*.55,.2); x=np.concatenate([x,np.zeros(int(.18*SR)),env(y,.05,.2)])
+    75	    x=flutter(filt(x,65,7000),rate=9+v*2,depth=.10+.03*v); x=norm(env(x,.06,.3),.72+.18*amp)
+    76	    out=ROOT/f'04-Final-Vocalizations/{emo}/{emo}-{v:02d}.wav'; save(out,x)
+    77	    rows.append({'emotion':emo,'variation':v,'file':str(out.relative_to(ROOT)),'duration':round(len(x)/SR,2),'sources':'+'.join(names),'pitch_semitones':p,'peak_dbfs':round(20*math.log10(np.max(np.abs(x))),1),'sha256':hashlib.sha256(out.read_bytes()).hexdigest()[:16]})
+    78	# preview montage one per emotion + samples
+    79	prev=[]; labels=[]
+    80	for emo in EMOTIONS:
+    81	    x=load(ROOT/f'04-Final-Vocalizations/{emo}/{emo}-02.wav'); prev += [x,np.zeros(int(.45*SR))]; labels.append(emo)
+    82	save(ROOT/'05-Previews/all-emotions-preview.wav',np.concatenate(prev))
+    83	subprocess.run(['ffmpeg','-y','-v','error','-i',str(ROOT/'05-Previews/all-emotions-preview.wav'),'-codec:a','libmp3lame','-q:a','2',str(ROOT/'05-Previews/all-emotions-preview.mp3')],check=True)
+    84	with open(ROOT/'07-Metadata/catalog.csv','w',newline='') as f:
+    85	    w=csv.DictWriter(f,fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
+    86	(ROOT/'07-Metadata/catalog.json').write_text(json.dumps(rows,indent=2))
+    87	print(len(rows),'finals')
+Creature calls | 48 kHz, 16-bit PCM, mono
+Calls contains 12 performances in preview order. Sources contains 10 trimmed animal-inspired samples for remixing. All sounds are AI-generated. Animal labels describe the intended timbre. No field recordings or movie samples were used.
+
+Each call keeps a continuous bear-like alien vocal underneath two animal textures that crossfade mid-phrase. Index.csv lists those textures and the approximate transition point measured from the start of each clip. The preview leaves half a second between calls.
+Emotion,Preview start (s),Duration (s),Opening texture,Closing texture,Crossfade center (s)
+01_Affectionate,0.0,3.43,Bear-cub,Seal,1.85
+02_Content,3.93,2.85,Walrus-groan,Bear-cub,1.71
+03_Questioning,7.28,2.63,Bear,Sea-lion,1.18
+04_Agreeing,10.41,2.59,Walrus-groan,Bear,1.37
+05_Excited,13.5,2.86,Badger-chatter,Sea-lion,1.77
+06_Annoyed,16.86,3.0,Bear,Badger-snarl,1.44
+07_Hurt,20.36,1.68,Badger-snarl,Seal,0.79
+08_Grieving,22.54,4.27,Walrus-groan,Walrus-keen,1.41
+09_Warning,27.31,2.78,Bear,Tiger,1.2
+10_Alarmed,30.59,1.32,Sea-lion,Badger-snarl,0.59
+11_Angry,32.41,3.83,Tiger,Lion,1.38
+12_Triumphant,36.74,3.39,Lion,Sea-lion,2.1
+
+exec
+/bin/bash -lc 'find . -type f ! -name '"'*.log' -printf '%p %s\\n' | sort; which ffmpeg ffprobe; python - <<'PY'
+import importlib.util as u
+for m in ['numpy','scipy','soundfile','pyloudnorm']: print(m, u.find_spec(m))
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ exited 127 in 0ms:
+./00-Existing-V1/Wookiee-Sounds/Calls/01_Affectionate.wav 329324
+./00-Existing-V1/Wookiee-Sounds/Calls/02_Content.wav 273644
+./00-Existing-V1/Wookiee-Sounds/Calls/03_Questioning.wav 252524
+./00-Existing-V1/Wookiee-Sounds/Calls/04_Agreeing.wav 248684
+./00-Existing-V1/Wookiee-Sounds/Calls/05_Excited.wav 274604
+./00-Existing-V1/Wookiee-Sounds/Calls/06_Annoyed.wav 288044
+./00-Existing-V1/Wookiee-Sounds/Calls/07_Hurt.wav 161324
+./00-Existing-V1/Wookiee-Sounds/Calls/08_Grieving.wav 409964
+./00-Existing-V1/Wookiee-Sounds/Calls/09_Warning.wav 266924
+./00-Existing-V1/Wookiee-Sounds/Calls/10_Alarmed.wav 126764
+./00-Existing-V1/Wookiee-Sounds/Calls/11_Angry.wav 367724
+./00-Existing-V1/Wookiee-Sounds/Calls/12_Triumphant.wav 325484
+./00-Existing-V1/Wookiee-Sounds/Creature-Preview.mp3 976364
+./00-Existing-V1/Wookiee-Sounds/Index.csv 641
+./00-Existing-V1/Wookiee-Sounds/Open-Me.html 6021
+./00-Existing-V1/Wookiee-Sounds/Readme.txt 542
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/01_Short_roar.wav 96044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/02_Laugh.wav 192044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/03_Question.wav 192044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/04_Reply.wav 192044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/05_Sad.wav 288044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/06_Growl.wav 288044
+./00-Existing-V1/Wookiee-Sounds/Reference-Takes/07_Battle_cry.wav 384044
+./00-Existing-V1/Wookiee-Sounds/Sources/Badger-chatter.wav 301484
+./00-Existing-V1/Wookiee-Sounds/Sources/Badger-snarl.wav 286124
+./00-Existing-V1/Wookiee-Sounds/Sources/Bear-cub.wav 323564
+./00-Existing-V1/Wookiee-Sounds/Sources/Bear.wav 239084
+./00-Existing-V1/Wookiee-Sounds/Sources/Lion.wav 244844
+./00-Existing-V1/Wookiee-Sounds/Sources/Sea-lion.wav 239084
+./00-Existing-V1/Wookiee-Sounds/Sources/Seal.wav 262124
+./00-Existing-V1/Wookiee-Sounds/Sources/Tiger.wav 334124
+./00-Existing-V1/Wookiee-Sounds/Sources/Walrus-groan.wav 222764
+./00-Existing-V1/Wookiee-Sounds/Sources/Walrus-keen.wav 270764
+./00-Existing-V1/Wookiee-Sounds/Wookiee-Preview.mp3 476396
+./02-Raw-Animals/bear-cub-commons.ogg 64092
+./02-Raw-Animals/lion-commons.ogg 77611
+./03-Processed-Sources/Badger-chatter.wav 452262
+./03-Processed-Sources/Badger-snarl.wav 429222
+./03-Processed-Sources/Bear-cub.wav 485382
+./03-Processed-Sources/Bear.wav 358662
+./03-Processed-Sources/Lion.wav 367302
+./03-Processed-Sources/Sea-lion.wav 358662
+./03-Processed-Sources/Seal.wav 393222
+./03-Processed-Sources/Tiger.wav 501222
+./03-Processed-Sources/Walrus-groan.wav 334182
+./03-Processed-Sources/Walrus-keen.wav 406182
+./03-Processed-Sources/_tmp.wav 288078
+./03-Processed-Sources/bear-cub-commons.wav 1429968
+./03-Processed-Sources/lion-commons.wav 1298914
+./04-Final-Vocalizations/Affectionate/Affectionate-01.wav 269670
+./04-Final-Vocalizations/Affectionate/Affectionate-02.wav 374502
+./04-Final-Vocalizations/Affectionate/Affectionate-03.wav 505542
+./04-Final-Vocalizations/Agreeing/Agreeing-01.wav 186726
+./04-Final-Vocalizations/Agreeing/Agreeing-02.wav 259302
+./04-Final-Vocalizations/Agreeing/Agreeing-03.wav 568398
+./04-Final-Vocalizations/Amused/Amused-01.wav 176358
+./04-Final-Vocalizations/Amused/Amused-02.wav 244902
+./04-Final-Vocalizations/Amused/Amused-03.wav 330582
+./04-Final-Vocalizations/Angry/Angry-01.wav 290406
+./04-Final-Vocalizations/Angry/Angry-02.wav 403302
+./04-Final-Vocalizations/Angry/Angry-03.wav 544422
+./04-Final-Vocalizations/Annoyed/Annoyed-01.wav 207462
+./04-Final-Vocalizations/Annoyed/Annoyed-02.wav 288102
+./04-Final-Vocalizations/Annoyed/Annoyed-03.wav 388902
+./04-Final-Vocalizations/Battle-cry/Battle-cry-01.wav 331876
+./04-Final-Vocalizations/Battle-cry/Battle-cry-02.wav 460902
+./04-Final-Vocalizations/Battle-cry/Battle-cry-03.wav 622182
+./04-Final-Vocalizations/Confused/Confused-01.wav 207462
+./04-Final-Vocalizations/Confused/Confused-02.wav 288102
+./04-Final-Vocalizations/Confused/Confused-03.wav 388902
+./04-Final-Vocalizations/Content/Content-01.wav 248934
+./04-Final-Vocalizations/Content/Content-02.wav 345702
+./04-Final-Vocalizations/Content/Content-03.wav 466662
+./04-Final-Vocalizations/Conversational/Conversational-01.wav 352614
+./04-Final-Vocalizations/Conversational/Conversational-02.wav 489702
+./04-Final-Vocalizations/Conversational/Conversational-03.wav 1050510
+./04-Final-Vocalizations/Disagreeing/Disagreeing-01.wav 197094
+./04-Final-Vocalizations/Disagreeing/Disagreeing-02.wav 273702
+./04-Final-Vocalizations/Disagreeing/Disagreeing-03.wav 369462
+./04-Final-Vocalizations/Excited/Excited-01.wav 228198
+./04-Final-Vocalizations/Excited/Excited-02.wav 316902
+./04-Final-Vocalizations/Excited/Excited-03.wav 427782
+./04-Final-Vocalizations/Exhausted/Exhausted-01.wav 269670
+./04-Final-Vocalizations/Exhausted/Exhausted-02.wav 374502
+./04-Final-Vocalizations/Exhausted/Exhausted-03.wav 505542
+./04-Final-Vocalizations/Frustrated/Frustrated-01.wav 248934
+./04-Final-Vocalizations/Frustrated/Frustrated-02.wav 345702
+./04-Final-Vocalizations/Frustrated/Frustrated-03.wav 466662
+./04-Final-Vocalizations/Greeting/Greeting-01.wav 165988
+./04-Final-Vocalizations/Greeting/Greeting-02.wav 230502
+./04-Final-Vocalizations/Greeting/Greeting-03.wav 508134
+./04-Final-Vocalizations/Grieving/Grieving-01.wav 414822
+./04-Final-Vocalizations/Grieving/Grieving-02.wav 576102
+./04-Final-Vocalizations/Grieving/Grieving-03.wav 777702
+./04-Final-Vocalizations/Hurt/Hurt-01.wav 165988
+./04-Final-Vocalizations/Hurt/Hurt-02.wav 230502
+./04-Final-Vocalizations/Hurt/Hurt-03.wav 311142
+./04-Final-Vocalizations/Laughing/Laughing-01.wav 228198
+./04-Final-Vocalizations/Laughing/Laughing-02.wav 316902
+./04-Final-Vocalizations/Laughing/Laughing-03.wav 427782
+./04-Final-Vocalizations/Questioning/Questioning-01.wav 207462
+./04-Final-Vocalizations/Questioning/Questioning-02.wav 288102
+./04-Final-Vocalizations/Questioning/Questioning-03.wav 628662
+./04-Final-Vocalizations/Sad/Sad-01.wav 290406
+./04-Final-Vocalizations/Sad/Sad-02.wav 403302
+./04-Final-Vocalizations/Sad/Sad-03.wav 544422
+./04-Final-Vocalizations/Scared/Scared-01.wav 155622
+./04-Final-Vocalizations/Scared/Scared-02.wav 216102
+./04-Final-Vocalizations/Scared/Scared-03.wav 291702
+./04-Final-Vocalizations/Surprised/Surprised-01.wav 124518
+./04-Final-Vocalizations/Surprised/Surprised-02.wav 172902
+./04-Final-Vocalizations/Surprised/Surprised-03.wav 233382
+./04-Final-Vocalizations/Triumphant/Triumphant-01.wav 311142
+./04-Final-Vocalizations/Triumphant/Triumphant-02.wav 432102
+./04-Final-Vocalizations/Triumphant/Triumphant-03.wav 583302
+./04-Final-Vocalizations/Warning/Warning-01.wav 228198
+./04-Final-Vocalizations/Warning/Warning-02.wav 316902
+./04-Final-Vocalizations/Warning/Warning-03.wav 427782
+./06-Scripts/build_library.py 5833
+/usr/bin/ffmpeg
+/usr/bin/ffprobe
+/bin/bash: line 1: python: command not found
+
+exec
+/bin/bash -lc "python3 -V; python3 - <<'PY'
+import importlib.util as u
+for m in ['numpy','scipy','soundfile','pyloudnorm']: print(m, u.find_spec(m))
+PY
+ls -la 05-Previews 07-Metadata; head -c 125 04-Final-Vocalizations/Agreeing/Agreeing-03.wav | od -tx1; which uv; which pip3; ls -a .." in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 0ms:
+Python 3.12.3
+numpy ModuleSpec(name='numpy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x72eb4b3f2e40>, origin='/usr/lib/python3/dist-packages/numpy/__init__.py', submodule_search_locations=['/usr/lib/python3/dist-packages/numpy'])
+scipy ModuleSpec(name='scipy', loader=<_frozen_importlib_external.SourceFileLoader object at 0x72eb4b3f2d80>, origin='/usr/lib/python3/dist-packages/scipy/__init__.py', submodule_search_locations=['/usr/lib/python3/dist-packages/scipy'])
+soundfile None
+pyloudnorm None
+05-Previews:
+total 9536
+drwxrws--- 1 root root      96 Dec 29 05:51 .
+drwxrws--- 1 root root     262 Dec 29 05:51 ..
+-rw-rw---- 1 root root  623133 Dec 29 05:51 all-emotions-preview.mp3
+-rw-rw---- 1 root root 9136902 Dec 29 05:51 all-emotions-preview.wav
+
+07-Metadata:
+total 28
+drwxrws--- 1 root root    46 Dec 29 05:51 .
+drwxrws--- 1 root root   262 Dec 29 05:51 ..
+-rw-rw---- 1 root root  8139 Dec 29 05:51 catalog.csv
+-rw-rw---- 1 root root 18555 Dec 29 05:51 catalog.json
+0000000 52 49 46 46 46 ac 08 00 57 41 56 45 66 6d 74 20
+0000020 28 00 00 00 fe ff 01 00 80 bb 00 00 80 32 02 00
+0000040 03 00 18 00 16 00 18 00 04 00 00 00 01 00 00 00
+0000060 00 00 10 00 80 00 00 aa 00 38 9b 71 4c 49 53 54
+0000100 1a 00 00 00 49 4e 46 4f 49 53 46 54 0e 00 00 00
+0000120 4c 61 76 66 36 33 2e 31 36 2e 31 30 30 00 64 61
+0000140 74 61 e8 ab 08 00 00 00 00 ff ff ff ff ff ff ff
+0000160 ff ff ff ff ff ff ff ff ff ff ff ff ff
+0000175
+/usr/bin/pip3
+.
+..
+NOTES.md
+refs
+sounds
+wookiee-sounds
+
+exec
+/bin/bash -lc 'ls -la; head -6 07-Metadata/catalog.csv; tail -4 07-Metadata/catalog.csv; cat -n 06-Scripts/build_library.py | tail -46; for p in 05-Previews/*; do ffprobe -v error -show_entries stream=codec_name,sample_rate,channels,duration "$p"; done; ls /tmp/ | head' in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 79ms:
+total 52
+drwxrws--- 1 root root   300 Dec 29 05:51 .
+drwxrws--- 1 root root    64 Dec 29 05:50 ..
+drwxrws--- 1 root root    28 Dec 29 05:50 00-Existing-V1
+drwxrws--- 1 root root    22 Dec 29 05:51 01-References
+drwxrws--- 1 root root    94 Dec 29 05:51 02-Raw-Animals
+drwxrws--- 1 root root   332 Dec 29 05:51 03-Processed-Sources
+drwxrws--- 1 root root   376 Dec 29 05:51 04-Final-Vocalizations
+drwxrws--- 1 root root    96 Dec 29 05:51 05-Previews
+drwxrws--- 1 root root    32 Dec 29 05:51 06-Scripts
+drwxrws--- 1 root root    46 Dec 29 05:51 07-Metadata
+-rw-rw---- 1 root root   817 Dec 29 05:51 README.md
+-rw-rw---- 1 root root 21062 Dec 29 05:51 codex-review.log
+-rw-rw---- 1 root root 22664 Dec 29 05:51 index.html
+emotion,variation,file,duration,sources,pitch_semitones,peak_dbfs,sha256
+Affectionate,1,04-Final-Vocalizations/Affectionate/Affectionate-01.wav,1.87,Bear-cub+Seal+Walrus-groan,-3.2,-1.5,c349242abd3982d3
+Affectionate,2,04-Final-Vocalizations/Affectionate/Affectionate-02.wav,2.6,Bear-cub+Seal+Walrus-groan,-2,-1.5,9eb1e50ebbaa3239
+Affectionate,3,04-Final-Vocalizations/Affectionate/Affectionate-03.wav,3.51,Bear-cub+Seal+Walrus-groan,-1.0,-1.5,feabb889bc301746
+Content,1,04-Final-Vocalizations/Content/Content-01.wav,1.73,Walrus-groan+Bear-cub+Bear,-4.2,-1.7,1c47d4fd06f284b8
+Content,2,04-Final-Vocalizations/Content/Content-02.wav,2.4,Walrus-groan+Bear-cub+Bear,-3,-1.7,a95138ff4b94b580
+Scared,3,04-Final-Vocalizations/Scared/Scared-03.wav,2.02,Seal+Badger-chatter+Sea-lion,5.0,-1.1,aa873013117246ff
+Exhausted,1,04-Final-Vocalizations/Exhausted/Exhausted-01.wav,1.87,Walrus-groan+Bear+Seal,-5.2,-1.8,846727a74b136274
+Exhausted,2,04-Final-Vocalizations/Exhausted/Exhausted-02.wav,2.6,Walrus-groan+Bear+Seal,-4,-1.8,ca279ab01b45ff3e
+Exhausted,3,04-Final-Vocalizations/Exhausted/Exhausted-03.wav,3.51,Walrus-groan+Bear+Seal,-3.0,-1.8,1646d943de876e4b
+    42	def norm(x,peak=.88):
+    43	    m=np.max(np.abs(x)) or 1; return x/m*peak
+    44	# sources
+    45	v1=ROOT/'00-Existing-V1/Wookiee-Sounds'
+    46	src={}
+    47	for p in (v1/'Sources').glob('*.wav'): src[p.stem]=load(p)
+    48	for p in (ROOT/'02-Raw-Animals').glob('*.ogg'): src[p.stem]=load(p)
+    49	calls={p.stem:load(p) for p in (v1/'Calls').glob('*.wav')}
+    50	refs={p.stem:load(p) for p in (v1/'Reference-Takes').glob('*.wav')}
+    51	# processed sources
+    52	for k,x in src.items(): save(ROOT/f'03-Processed-Sources/{k}.wav',norm(env(filt(x),.03,.08),.9))
+    53	EMOTIONS={
+    54	'Affectionate':(['Bear-cub','Seal','Walrus-groan'],-2,2.6,.65),'Content':(['Walrus-groan','Bear-cub','Bear'],-3,2.4,.55),
+    55	'Greeting':(['Bear','Sea-lion','Bear-cub'],0,1.6,.8),'Questioning':(['Bear','Sea-lion','Seal'],2,2.0,.85),
+    56	'Conversational':(['Bear','Seal','Sea-lion'],-1,3.4,.7),'Agreeing':(['Walrus-groan','Bear','Seal'],-2,1.8,.6),
+    57	'Disagreeing':(['Bear','Badger-snarl','Walrus-groan'],1,1.9,.75),'Confused':(['Seal','Sea-lion','Bear-cub'],3,2.0,.8),
+    58	'Amused':(['Badger-chatter','Sea-lion','Bear-cub'],2,1.7,.9),'Laughing':(['Badger-chatter','Sea-lion','Seal'],1,2.2,1.0),
+    59	'Excited':(['Badger-chatter','Sea-lion','Bear-cub'],3,2.2,1.0),'Surprised':(['Sea-lion','Badger-chatter','Seal'],4,1.2,1.0),
+    60	'Annoyed':(['Bear','Badger-snarl','Tiger'],0,2.0,.85),'Frustrated':(['Badger-snarl','Bear','Lion'],1,2.4,.95),
+    61	'Warning':(['Bear','Tiger','Lion'],-1,2.2,1.0),'Angry':(['Tiger','Lion','Bear'],0,2.8,1.0),
+    62	'Battle-cry':(['Lion','Tiger','Bear'],1,3.2,1.0),'Triumphant':(['Lion','Sea-lion','Tiger'],2,3.0,1.0),
+    63	'Hurt':(['Badger-snarl','Seal','Walrus-keen'],2,1.6,.8),'Sad':(['Walrus-keen','Walrus-groan','Seal'],-3,2.8,.6),
+    64	'Grieving':(['Walrus-groan','Walrus-keen','Bear-cub'],-4,4.0,.65),'Scared':(['Seal','Badger-chatter','Sea-lion'],4,1.5,.9),
+    65	'Exhausted':(['Walrus-groan','Bear','Seal'],-4,2.6,.5)}
+    66	rows=[]
+    67	for emo,(names,base_pitch,dur,amp) in EMOTIONS.items():
+    68	 for v in range(1,4):
+    69	    d=dur*[0.72,1.0,1.35][v-1]; p=base_pitch+[-1.2,0,1.0][v-1]
+    70	    a=trim(pitch(src[names[0]],p),d,0.05*v); b=trim(pitch(src[names[1]],p+1),d,0.1*v); c=trim(pitch(src[names[2]],p-1),d,0.03*v)
+    71	    x=crossfade(a,b,at=.45+.08*v,fade=.45); x=0.82*x+0.35*c  # continuous foundation
+    72	    # conversational longer: add second phrase
+    73	    if v==3 and emo in ('Conversational','Greeting','Questioning','Agreeing'):
+    74	        y=trim(pitch(src[names[1]],p+2),d*.55,.2); x=np.concatenate([x,np.zeros(int(.18*SR)),env(y,.05,.2)])
+    75	    x=flutter(filt(x,65,7000),rate=9+v*2,depth=.10+.03*v); x=norm(env(x,.06,.3),.72+.18*amp)
+    76	    out=ROOT/f'04-Final-Vocalizations/{emo}/{emo}-{v:02d}.wav'; save(out,x)
+    77	    rows.append({'emotion':emo,'variation':v,'file':str(out.relative_to(ROOT)),'duration':round(len(x)/SR,2),'sources':'+'.join(names),'pitch_semitones':p,'peak_dbfs':round(20*math.log10(np.max(np.abs(x))),1),'sha256':hashlib.sha256(out.read_bytes()).hexdigest()[:16]})
+    78	# preview montage one per emotion + samples
+    79	prev=[]; labels=[]
+    80	for emo in EMOTIONS:
+    81	    x=load(ROOT/f'04-Final-Vocalizations/{emo}/{emo}-02.wav'); prev += [x,np.zeros(int(.45*SR))]; labels.append(emo)
+    82	save(ROOT/'05-Previews/all-emotions-preview.wav',np.concatenate(prev))
+    83	subprocess.run(['ffmpeg','-y','-v','error','-i',str(ROOT/'05-Previews/all-emotions-preview.wav'),'-codec:a','libmp3lame','-q:a','2',str(ROOT/'05-Previews/all-emotions-preview.mp3')],check=True)
+    84	with open(ROOT/'07-Metadata/catalog.csv','w',newline='') as f:
+    85	    w=csv.DictWriter(f,fieldnames=rows[0].keys()); w.writeheader(); w.writerows(rows)
+    86	(ROOT/'07-Metadata/catalog.json').write_text(json.dumps(rows,indent=2))
+    87	print(len(rows),'finals')
+[STREAM]
+codec_name=mp3
+sample_rate=48000
+channels=1
+duration=63.450000
+[/STREAM]
+[STREAM]
+codec_name=pcm_s24le
+sample_rate=48000
+channels=1
+duration=63.450000
+[/STREAM]
+hawk-reply.txt
+installshot
+jarvis-tool-output-DrTedw.txt
+jarvis-tool-output-hAPFPC.json
+make_board.py
+pytest-of-root
+systemd-private-571a0c7a9b934cb08ecbfffcf4644961-home-assistant.service-mn36eU
+update-check
+v5.json
+
+exec
+/bin/bash -lc 'cat README.md; cat 02-Raw-Animals/*.md 01-References/*.md; ls 02-Raw-Animals/; find . -maxdepth 1 -type f; sha256sum 06-Scripts/build_library.py' in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 0ms:
+# Full Treehouse Wookiee Sounds
+
+69 finals: 23 emotions x3, 48kHz 24-bit WAV. V1 preserved in 00-Existing-V1. Sources: user-supplied V1 AI-generated animal-inspired samples (see V1 Readme: no field/movie samples) plus Wikimedia Commons bear cub/lion public-domain/CC files in 02-Raw-Animals. Method: Ben Burtt-inspired bear foundation + walrus/seal/sea-lion/badger/lion/tiger crossfades mid-phrase, pitch/formant-ish shifts, throat flutter, envelopes. Open index.html locally. Preview 05-Previews/all-emotions-preview.mp3.
+
+Limitations: Freesound downloads require login, not used; reference soundboards not copied (copyright), only acoustic targets documented. Real animal library limited to 2 Commons files + V1 generated sources; individual sources may still be recognizable in some takes. Shane ear check needed.
+# Raw animals
+- bear-cub-commons.ogg Wikimedia Commons File:Bear growl.ogg, Shizhao 2007, check Commons page license.
+- lion-commons.ogg Wikimedia Commons File:Lion raring-sound1TamilNadu178.ogg, public domain per page.
+- V1 Sources in 00-Existing-V1: AI-generated animal-inspired, user supplied, no field/movie samples per Readme.
+- Freesound candidates found CC0 (grizzly NPS, sea lion) but download requires login; not acquired.
+# References (not copied)
+- Ben Burtt method: bears foundation (back-of-mouth), walrus moan, lion, badger, seal; sort by emotion, cut together. Sources: https://en.wikipedia.org/wiki/Kashyyyk ; https://sites.tufts.edu/starwarssound/sound-people-or-worse
+- User-requested soundboardbox/Myinstants: reference listening only, no files copied, licensing unclear/copyrighted film audio.
+- Acoustic targets: low bear fundamental, walrus descending keen for sad, seal/sea-lion rising inflection question, badger chatter excitement, lion/tiger power, irregular flutter, phrase envelopes.
+bear-cub-commons.ogg
+lion-commons.ogg
+manifest.md
+./codex-review.log
+./index.html
+./README.md
+f9b36987555aa4eeff6d04da05a3a0fd5b144816c43fea7177dc79ae2b33e5fa  06-Scripts/build_library.py
+
+exec
+/bin/bash -lc "OPENBLAS_NUM_THREADS=1 python3 -B - <<'PY'
+import ast, json,csv,wave,hashlib,math
+import numpy as np
+from scipy.signal import welch, resample_poly
+from pathlib import Path as P
+v=P(\"00-Existing-V1/Wookiee-Sounds\")
+f=P(\"04-Final-Vocalizations\")
+s=P(\"06-Scripts/build_library.py\").read_text()
+em=ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and n.targets[0].id=='EMOTIONS'))
+ind=list(csv.DictReader((v/\"Index.csv\").open()))
+old={r['Emotion'][3:]:r for r in ind}
+rows=json.load(open('07-Metadata/catalog.json'))
+csvs=list(csv.DictReader(open('07-Metadata/catalog.csv')))
+def read(path,width=3):
+ with wave.open(str(path)) as w:
+  assert (w.getnchannels(),w.getframerate(),w.getsampwidth())==(1,48000,width)
+  n=w.getnframes(); b=w.readframes(n)
+  assert len(b)==n*width
+ if width==2:return np.frombuffer(b,'<i2')/32768.
+ b=np.frombuffer(b,'u1').reshape(-1,3).astype(np.int32)
+ return ((b[:,0]<<8)+(b[:,1]<<16)+(b[:,2]<<24))/2147483648.
+calls={k:read(v/'Calls'/(r['Emotion']+'.wav'),2) for k,r in old.items()}
+src={p.stem:read(p,2) for p in (v/'Sources').glob('*.wav')}
+final={(e,i):read(f/e/f'{e}-{i:02d}.wav') for e in em for i in (1,2,3)}
+db=lambda x:20*np.log10(np.maximum(1e-10,x))
+pk=lambda x:np.abs(x).max()
+rms=lambda x:np.sqrt(np.mean(x*x))
+print('v1 only',old.keys()-em.keys(),'new only',em.keys()-old.keys())
+print('mismatches',[(e,r) for e,r in old.items() if e in em and em[e][0][:2]"'!=[r['"'Opening texture'],r['Closing texture']]])
+print('underlay Bear',[(k,n[2]) for k,(n,*_) in em.items() if n[2].startswith('Bear')])
+print('Bear any',sum(any(x.startswith(\"Bear\") for x in n) for n,*_ in em.values()))
+t=0
+for k,r in old.items():
+ d=len(calls[k])/48000
+ assert d==float(r['Duration (s)']) and abs(float(r['Preview start (s)'])-t)<.001
+ t+=d+.5
+ print(k,round(float(r['Crossfade center (s)'])/d,3),d,em[k][2] if k in em else '')
+print(len(em),len(final),len(rows),len(csvs),len(list(f.rglob(\"*.wav\"))))
+assert len(rows)==len(csvs)==len(final)==69 and set(P(r['file']) for r in rows)==set(f.rglob('*.wav'))
+h=set(); ph=set(); pads=[]; audible=[]; durations=[]
+for ((k,i),x),r,c in zip(final.items(),rows,csvs):
+ assert {a:str(b) for a,b in r.items()}==c
+ path=f/k/f'{k}-{i:02d}.wav'
+ hs=hashlib.sha256(path.read_bytes()).hexdigest();h.add(hs); ph.add(hashlib.sha256(x.tobytes()).hexdigest())
+ names,p0,d0,amp=em[k];p=p0+[-1.2,0,1][i-1];d=d0*[.72,1,1.35][i-1];n=int(d*48000)
+ assert r['emotion']==k and r['variation']==i and str(path)==r['file'] and r['sha256']==hs[:16] and r['duration']==round(len(x)/48000,2) and r['sources']=='+'.join(names) and r['pitch_semitones']==p and r['peak_dbfs']==round(db(pk(x)),1)
+ extra= i==3 and k in ('Conversational','Greeting','Questioning','Agreeing')
+ assert len(x)==n+(int(.18*48000)+int(d*.55*48000) if extra else 0)
+ durations.append(len(x)/48000)
+ if extra: print('join',k,n/48000,len(x)/48000,db(pk(x[n-10:n+120])),db(pk(np.diff(x[n-10:n+120]))),db(pk(np.diff(x))),db(rms(x[n-480:n])),db(rms(x[n+960:n+8000])))
+ for j,(name,semi,needed) in enumerate(zip(names+([names[1]] if extra else []),[p,p+1,p-1,p+2],[n]*3+[int(d*.55*48000)])):
+  avail=int(len(src[name])*(.3+.7/2**(semi/12))) if abs(semi)>=.01 else len(src[name])
+  if needed>avail:
+   item=(round((needed-avail)/48000,3),k,i,j,name,round(avail/48000,3))
+   pads.append(item)
+   if j or avail<int((.45+.08*i)*n)+10800: audible.append(item)
+print('OK',len(h),len(ph),min(durations),max(durations),sum(durations))
+for a in (pads,audible):
+ print('pads',len(a),len(set(z[1:3] for z in a)),[len(set(z[1:3] for z in a if z[2]==i)) for i in [1,2,3]],sorted(a,reverse=True)[:6])
+prev=read(P(\"05-Previews/all-emotions-preview.wav\"))
+exp=np.concatenate([np.r_[final[(k,2)],np.zeros(21600)] for k in em]);print('prev',len(prev)/48000,pk(prev-exp),len(np.unique(prev)),np.count_nonzero((prev*2**23).astype(int)%256))
+
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 3281ms:
+v1 only {'Alarmed'} new only {'Battle-cry', 'Confused', 'Laughing', 'Conversational', 'Disagreeing', 'Greeting', 'Surprised', 'Exhausted', 'Scared', 'Amused', 'Sad', 'Frustrated'}
+mismatches []
+underlay Bear [('Content', 'Bear'), ('Greeting', 'Bear-cub'), ('Confused', 'Bear-cub'), ('Amused', 'Bear-cub'), ('Excited', 'Bear-cub'), ('Angry', 'Bear'), ('Battle-cry', 'Bear'), ('Grieving', 'Bear-cub')]
+Bear any 17
+Affectionate 0.539 3.43 2.6
+Content 0.6 2.85 2.4
+Questioning 0.449 2.63 2.0
+Agreeing 0.529 2.59 1.8
+Excited 0.619 2.86 2.2
+Annoyed 0.48 3.0 2.0
+Hurt 0.47 1.68 1.6
+Grieving 0.33 4.27 4.0
+Warning 0.432 2.78 2.2
+Alarmed 0.447 1.32 
+Angry 0.36 3.83 2.8
+Triumphant 0.619 3.39 3.0
+23 69 69 69 69
+join Greeting 2.16 3.528 -48.3745993472592 -62.81574988593846 -21.468116604265745 -48.33418974543427 -133.74639968259535
+join Questioning 2.7 4.365 -12.49919855567681 -22.58465054358119 -18.697519411420497 -14.694570422933184 -100.5956365479342
+join Conversational 4.59 7.2945 -19.10397092198654 -28.55683603191001 -20.914881981857235 -16.638595573157872 -135.207472327451
+join Agreeing 2.43 3.9465 -30.03241344454842 -40.04360598544914 -20.28089122057463 -31.306104078442264 -118.61938653907443
+OK 69 69 0.864 7.2945 170.2709375
+pads 60 27 [0, 8, 19] [(2.773, 'Grieving', 3, 0, 'Walrus-groan', 2.627), (2.338, 'Grieving', 3, 1, 'Walrus-keen', 3.062), (2.1, 'Conversational', 3, 0, 'Bear', 2.49), (1.996, 'Conversational', 3, 2, 'Sea-lion', 2.594), (1.967, 'Conversational', 3, 1, 'Seal', 2.623), (1.965, 'Battle-cry', 3, 0, 'Lion', 2.355)]
+pads 44 25 [0, 8, 17] [(2.773, 'Grieving', 3, 0, 'Walrus-groan', 2.627), (2.338, 'Grieving', 3, 1, 'Walrus-keen', 3.062), (2.1, 'Conversational', 3, 0, 'Bear', 2.49), (1.996, 'Conversational', 3, 2, 'Sea-lion', 2.594), (1.967, 'Conversational', 3, 1, 'Seal', 2.623), (1.965, 'Battle-cry', 3, 0, 'Lion', 2.355)]
+prev 63.45 3.0517578125e-05 45856 1243321
+
+codex
+I verified all 69 WAVs against the script and both catalogs. The plan keeps 11 V1 labels and drops `Alarmed`. I also found that the continuous layer uses Bear or Bear-cub in only 8 of 23 recipes. I’ll measure the audio and flag the takes that most need a listening check.
+exec
+/bin/bash -lc "OPENBLAS_NUM_THREADS=1 python3 -B - <<'PY'
+import ast, json,csv,wave,hashlib,math
+import numpy as np
+from scipy.signal import welch, resample_poly
+from pathlib import Path as P
+v=P(\"00-Existing-V1/Wookiee-Sounds\")
+f=P(\"04-Final-Vocalizations\")
+s=P(\"06-Scripts/build_library.py\").read_text()
+em=ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and n.targets[0].id=='EMOTIONS'))
+ind=list(csv.DictReader((v/\"Index.csv\").open()))
+old={r['Emotion'][3:]:r for r in ind}
+rows=json.load(open('07-Metadata/catalog.json'))
+csvs=list(csv.DictReader(open('07-Metadata/catalog.csv')))
+def read(path,width=3):
+ with wave.open(str(path)) as w:
+  assert (w.getnchannels(),w.getframerate(),w.getsampwidth())==(1,48000,width)
+  n=w.getnframes(); b=w.readframes(n)
+  assert len(b)==n*width
+ if width==2:return np.frombuffer(b,'<i2')/32768.
+ b=np.frombuffer(b,'u1').reshape(-1,3).astype(np.int32)
+ return ((b[:,0]<<8)+(b[:,1]<<16)+(b[:,2]<<24))/2147483648.
+calls={k:read(v/'Calls'/(r['Emotion']+'.wav'),2) for k,r in old.items()}
+src={p.stem:read(p,2) for p in (v/'Sources').glob('*.wav')}
+final={(e,i):read(f/e/f'{e}-{i:02d}.wav') for e in em for i in (1,2,3)}
+db=lambda x:20*np.log10(np.maximum(1e-10,x))
+pk=lambda x:np.abs(x).max()
+rms=lambda x:np.sqrt(np.mean(x*x))
+def stats(x):
+ f,p=welch(x,48000,nperseg=4096)
+ bands=np.array([0,65,120,250,500,1000,3000,7000,24000])
+ return np.r_[len(x)/48000,db(pk(x)),db(rms(x)),db(pk(x)/rms(x)),sum(f*p)/p.sum(),f[np.argmax(p)],f[np.searchsorted(np.cumsum(p),.95*sum(p))],np.histogram(f,bands,weights=p)[0]/p.sum()*100, np.max(abs(np.mean(x)))]
+for name,group in [('V1',calls),('all',final),('02',{k:x for (k,i),x in final.items() if i==2}),('src',src)]:
+ a=[]
+ print(name,'dur,pk,rms,crest,centroid,maxf,f95,0/65/120/250/500/1k/3k/7k/24k,dc')
+ for k,x in group.items():
+  t=stats(x); a.append(t)
+  if name"'!='"'all':print(k,' '.join('%g'%round(j,2) for j in t[:-1]))
+ for z in np.percentile(a,[0,25,50,75,100],axis=0):print(' '.join('%g'%round(j,3) for j in z))
+ print('65-500',np.percentile([sum(z[8:11]) for z in a],[0,25,50,75,100]))
+ print('below 1k',np.percentile([sum(z[7:12]) for z in a],[0,25,50,75,100]))
+print('oversample',max((db(pk(resample_poly(x,4,1))),k) for k,x in final.items()))
+print('DC',max((db(abs(np.mean(x))),k) for k,x in final.items()))
+print('ends',max((pk(x[[0,-1]]),k) for k,x in final.items()))
+
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 4068ms:
+V1 dur,pk,rms,crest,centroid,maxf,f95,0/65/120/250/500/1k/3k/7k/24k,dc
+Affectionate 3.43 -8.18 -20 11.82 377.73 70.31 960.94 6.95 16.22 13.76 35.37 25.57 2.09 0.04 0
+Content 2.85 -11.01 -22 10.99 307.56 175.78 1136.72 8.76 15.08 40.27 17.82 10.55 7.49 0.03 0
+Questioning 2.63 -5.81 -18 12.19 459.9 468.75 1382.81 1.31 4.42 16.83 57.72 11.75 7.87 0.1 0
+Agreeing 2.59 -6.36 -19 12.64 393.58 304.69 1066.41 1.6 7.75 30.7 37.62 15.48 6.77 0.08 0
+Excited 2.86 -5.28 -17 11.72 712.35 445.31 1734.38 1.49 2.26 3.24 55.94 16.32 20.54 0.21 0
+Annoyed 3 -4.26 -17 12.74 732.97 410.16 1523.44 1.96 0.93 9.43 29.79 34.39 23.29 0.21 0.01
+Hurt 1.68 -7.33 -19 11.67 712.62 187.5 1863.28 4 1.07 26.72 10.92 28.08 28.98 0.21 0.01
+Grieving 4.27 -4.96 -18 13.04 362.84 164.06 750 9.87 10.71 21.22 26.59 29.85 1.68 0.06 0.01
+Warning 2.78 -5.61 -17 11.39 200.5 140.62 468.75 6.62 19.27 56.07 15.23 2.34 0.4 0.06 0
+Alarmed 1.32 -5.64 -16 10.36 872.37 375 1875 2.88 1.55 6.57 26.41 18.89 43.5 0.19 0.01
+Angry 3.83 -3.57 -14 10.43 431.61 421.88 855.47 4.52 6.83 11.23 47.72 25.65 3.99 0.05 0
+Triumphant 3.39 -4.86 -15 10.14 471.07 445.31 914.06 1.44 6.91 16.43 34.12 37.14 3.9 0.06 0.01
+1.32 -11.006 -22 10.136 200.496 70.312 468.75 1.305 0.928 3.243 10.922 2.338 0.401 0.033 0.002 0
+2.62 -6.601 -19 10.853 374.012 172.852 899.414 1.569 2.082 10.778 24.263 14.549 3.446 0.057 0.003 0
+2.855 -5.625 -17.5 11.697 445.755 339.844 1101.56 3.439 6.868 16.63 31.958 22.233 7.13 0.068 0.004 0
+3.4 -4.939 -16.75 12.301 712.416 427.734 1576.17 6.707 11.804 27.714 40.147 28.524 21.224 0.193 0.007 0
+4.27 -3.571 -14 13.036 872.372 468.75 1875 9.869 19.271 56.073 57.721 37.135 43.501 0.215 0.01 0
+65-500 [34.52936276 53.13197498 63.39262847 73.8951216  90.57317166]
+below 1k [56.30419408 78.55847679 92.81350382 96.49692826 99.5351896 ]
+all dur,pk,rms,crest,centroid,maxf,f95,0/65/120/250/500/1k/3k/7k/24k,dc
+0.864 -1.83 -18.576 12.016 230.676 128.906 527.344 0.001 0.001 0.003 5.517 6.544 0.374 0.003 0 0
+1.62 -1.545 -16.584 13.187 455.327 269.531 902.344 0.003 0.002 0.065 28.711 20.951 2.47 0.028 0 0
+2.2 -1.18 -15.496 14.209 547.564 433.594 1160.16 0.009 0.475 6.889 36.365 29.767 8.131 0.081 0.001 0
+2.97 -0.915 -14.598 15.367 718.295 480.469 1312.5 0.107 1.991 21.08 50.746 44.784 21.844 0.201 0.002 0
+7.294 -0.915 -12.991 17.03 1040.51 1113.28 1921.88 0.393 12.797 63.222 76.304 66.834 54.421 0.889 0.011 0
+65-500 [ 5.5835588  34.83863202 57.80212695 68.57465992 92.02391341]
+below 1k [45.09065765 78.15186059 91.78840062 97.43284951 99.58201263]
+02 dur,pk,rms,crest,centroid,maxf,f95,0/65/120/250/500/1k/3k/7k/24k,dc
+Affectionate 2.6 -1.55 -16.33 14.79 455.33 281.25 1007.81 0.03 0.49 5.62 56.4 31.81 5.64 0.02 0
+Content 2.4 -1.73 -15.09 13.36 357.49 292.97 656.25 0.07 2.12 28.12 48.69 20.11 0.81 0.08 0
+Greeting 1.6 -1.27 -15.1 13.83 494.1 433.59 878.91 0 0.03 4.34 76.3 15.57 3.68 0.07 0
+Questioning 2 -1.18 -16.5 15.32 569.13 468.75 1136.72 0 0.02 3.61 61.94 25.27 9.07 0.09 0
+Conversational 3.4 -1.45 -17.43 15.98 491.83 375 925.78 0.01 0.04 5.67 63.46 26.7 3.93 0.2 0
+Agreeing 1.8 -1.64 -16.2 14.56 459.92 175.78 949.22 0.02 2.01 27.06 30.15 39.98 0.71 0.07 0
+Disagreeing 1.9 -1.36 -17 15.64 556.96 339.84 1160.16 0.01 0.75 15.75 40.73 33.2 9.29 0.26 0.01
+Confused 2 -1.27 -13.65 12.38 718.3 480.47 1242.19 0 0 0.04 38.88 39.23 21.84 0 0
+Amused 1.7 -1.09 -13.11 12.02 689.42 468.75 1289.06 0 0 0 63.53 12.9 23.49 0.07 0
+Laughing 2.2 -0.92 -15.39 14.48 750.06 445.31 1312.5 0 0 0.02 43.8 24.22 31.8 0.15 0
+Excited 2.2 -0.92 -16.19 15.28 812.62 468.75 1570.31 0 0 0 50.75 11.15 37.79 0.31 0
+Surprised 1.2 -0.92 -14.86 13.95 802.51 468.75 1406.25 0 0 0.01 34.82 51.25 13.71 0.2 0
+Annoyed 2 -1.18 -17.17 15.99 489.26 140.62 1160.16 0.13 3.95 26.94 35.73 22.98 9.98 0.28 0.01
+Frustrated 2.4 -1 -16.14 15.14 829.64 527.34 1710.94 0 0.16 1.3 16.83 51.8 29.31 0.59 0
+Warning 2.2 -0.92 -16.28 15.37 370.55 152.34 902.34 0.23 3.92 37 38.25 17.12 3.35 0.15 0
+Angry 2.8 -0.92 -13.37 12.45 230.68 140.62 527.34 0.35 12.8 63.22 16.01 6.54 1 0.08 0
+Battle-cry 3.2 -0.92 -16.58 15.67 511.89 164.06 1183.59 0.19 5.14 20.33 36.36 30 7.86 0.12 0
+Triumphant 3 -0.92 -14.9 13.98 540.5 152.34 1253.91 0.13 3.5 18.96 41.16 28.04 8.13 0.08 0
+Hurt 1.6 -1.27 -16.41 15.14 1040.51 796.88 1816.41 0 0 0.08 11.1 43.95 44.13 0.73 0
+Sad 2.8 -1.64 -15.85 14.21 577.44 703.12 878.91 0.03 0.31 8.7 23.55 66.83 0.56 0.01 0
+Grieving 4 -1.55 -14.6 13.05 419.54 257.81 691.41 0.15 1.45 24.9 34.08 37.2 2.2 0.02 0
+Scared 1.5 -1.09 -15.16 14.07 849.5 457.03 1382.81 0 0 0.03 21.56 48.48 29.83 0.11 0
+Exhausted 2.6 -1.83 -17.56 15.73 448.72 421.88 867.19 0.1 1.47 17.38 52.56 27.14 1.21 0.14 0
+1.2 -1.83 -17.563 12.016 230.676 140.625 527.344 0.001 0.001 0.003 11.103 6.544 0.562 0.004 0 0
+1.85 -1.499 -16.454 13.888 457.624 216.797 890.625 0.003 0.002 0.058 32.116 21.548 2.772 0.07 0 0
+2.2 -1.18 -16.141 14.564 540.504 421.875 1160.16 0.009 0.314 5.668 38.884 28.039 8.131 0.108 0.002 0
+2.7 -0.915 -14.993 15.344 734.176 468.75 1300.78 0.111 2.063 22.619 51.651 39.604 22.669 0.2 0.003 0
+4 -0.915 -13.106 15.994 1040.51 796.875 1816.41 0.352 12.797 63.222 76.304 66.834 44.128 0.733 0.011 0
+65-500 [11.1839889  41.37203854 61.83413544 67.8884599  92.02391341]
+below 1k [55.13675661 77.29295622 91.78840062 97.14502906 99.43086124]
+src dur,pk,rms,crest,centroid,maxf,f95,0/65/120/250/500/1k/3k/7k/24k,dc
+Bear-cub 3.37 -2.16 -18.77 16.62 331.58 316.41 328.12 0.01 0 0.02 96.99 1.94 0.98 0.04 0.03
+Sea-lion 2.49 -2.16 -12.74 10.58 542.88 410.16 843.75 0 0 0 70.09 25.56 4.34 0 0
+Badger-chatter 3.14 -2.16 -18.75 16.59 1105.11 1031.25 1546.88 0 0 0.01 0.19 26.64 72.71 0.42 0.02
+Seal 2.73 -2.16 -14.94 12.78 717.23 714.84 1101.56 0 0 0.1 19.33 54.75 25.82 0 0
+Walrus-groan 2.32 -2.16 -15.8 13.64 472.47 175.78 761.72 0.03 3.48 26.01 17.79 52.56 0.09 0.04 0
+Bear 2.49 -2.16 -16.28 14.12 523.39 480.47 984.38 0.02 0.06 6.69 51.9 36.74 4.19 0.39 0.02
+Lion 2.55 -2.16 -16.82 14.67 596.52 363.28 1218.75 0.07 1.26 6.37 43.13 38.72 10.37 0.07 0
+Walrus-keen 2.82 -2.16 -14.2 12.04 568.01 304.69 937.5 0.01 0 0.63 34.49 60.23 4.64 0.01 0
+Badger-snarl 2.98 -2.16 -18.67 16.52 1274.29 632.81 1792.97 0 0 0.03 0.21 27.82 70.58 1.28 0.07
+Tiger 3.48 -2.16 -16.09 13.93 154.13 152.34 199.22 2.36 19.27 74.16 3.43 0.49 0.24 0.05 0.01
+2.32 -2.158 -18.774 10.579 154.128 152.344 199.219 0.003 0.001 0.002 0.188 0.492 0.093 0.001 0 0
+2.505 -2.158 -18.211 12.998 485.196 307.617 782.227 0.004 0.002 0.02 7.019 25.828 1.78 0.014 0 0
+2.775 -2.158 -16.184 14.026 555.443 386.719 960.938 0.007 0.004 0.365 26.908 32.277 4.49 0.045 0.004 0
+3.1 -2.158 -15.157 16.053 687.054 594.727 1189.45 0.028 0.958 6.612 49.706 49.097 21.959 0.311 0.024 0
+3.48 -2.158 -12.738 16.615 1274.29 1031.25 1792.97 2.357 19.268 74.164 96.99 60.229 72.706 1.281 0.074 0
+65-500 [ 0.20151378 23.35098387 49.02012862 67.23159154 97.00867579]
+below 1k [26.84836681 78.01974066 95.3794076  98.12727447 99.86898512]
+oversample (-0.8993941249181598, ('Laughing', 2))
+DC (-106.40811233192132, ('Battle-cry', 1))
+ends (0.0, ('Warning', 3))
+
+exec
+/bin/bash -lc 'for f in 04-Final-Vocalizations/Content/Content-02.wav 05-Previews/*; do ffmpeg -hide_banner -nostats -i "$f" -filter:a ebur128=peak=true:framelog=verbose -f null - 2>&1 | tail -14; done; ls -la' in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 746ms:
+  Integrated loudness:
+    I:         -15.5 LUFS
+    Threshold: -25.5 LUFS
+
+  Loudness range:
+    LRA:         0.0 LU
+    Threshold:   0.0 LUFS
+    LRA low:     0.0 LUFS
+    LRA high:    0.0 LUFS
+
+  True peak:
+    Peak:       -1.7 dBFS
+[out#0/null @ 0x5a37bf1c5540] video:0KiB audio:225KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:02.40 bitrate=N/A speed= 150x elapsed=0:00:00.01    
+  Integrated loudness:
+    I:         -16.0 LUFS
+    Threshold: -26.6 LUFS
+
+  Loudness range:
+    LRA:         3.7 LU
+    Threshold: -36.8 LUFS
+    LRA low:   -18.5 LUFS
+    LRA high:  -14.9 LUFS
+
+  True peak:
+    Peak:       -0.9 dBFS
+[out#0/null @ 0x5b10c1baaf40] video:0KiB audio:5948KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:03.45 bitrate=N/A speed= 227x elapsed=0:00:00.27    
+  Integrated loudness:
+    I:         -16.0 LUFS
+    Threshold: -26.6 LUFS
+
+  Loudness range:
+    LRA:         3.7 LU
+    Threshold: -36.8 LUFS
+    LRA low:   -18.5 LUFS
+    LRA high:  -14.9 LUFS
+
+  True peak:
+    Peak:       -0.9 dBFS
+[out#0/null @ 0x5ab62f238cc0] video:0KiB audio:5948KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:01:03.45 bitrate=N/A speed= 274x elapsed=0:00:00.23    
+total 76
+drwxrws--- 1 root root   300 Dec 29 05:51 .
+drwxrws--- 1 root root    64 Dec 29 05:50 ..
+drwxrws--- 1 root root    28 Dec 29 05:50 00-Existing-V1
+drwxrws--- 1 root root    22 Dec 29 05:51 01-References
+drwxrws--- 1 root root    94 Dec 29 05:51 02-Raw-Animals
+drwxrws--- 1 root root   316 Dec 29 05:51 03-Processed-Sources
+drwxrws--- 1 root root   376 Dec 29 05:51 04-Final-Vocalizations
+drwxrws--- 1 root root    96 Dec 29 05:51 05-Previews
+drwxrws--- 1 root root    32 Dec 29 05:51 06-Scripts
+drwxrws--- 1 root root    46 Dec 29 05:51 07-Metadata
+-rw-rw---- 1 root root   817 Dec 29 05:51 README.md
+-rw-rw---- 1 root root 45807 Dec 29 05:52 codex-review.log
+-rw-rw---- 1 root root 23456 Dec 29 05:52 index.html
+
+exec
+/bin/bash -lc "OPENBLAS_NUM_THREADS=1 python3 -B - <<'PY'
+import ast, json,csv,wave,hashlib,math
+import numpy as np
+from scipy.signal import welch, resample_poly
+from pathlib import Path as P
+v=P(\"00-Existing-V1/Wookiee-Sounds\")
+f=P(\"04-Final-Vocalizations\")
+s=P(\"06-Scripts/build_library.py\").read_text()
+em=ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and n.targets[0].id=='EMOTIONS'))
+ind=list(csv.DictReader((v/\"Index.csv\").open()))
+old={r['Emotion'][3:]:r for r in ind}
+rows=json.load(open('07-Metadata/catalog.json'))
+csvs=list(csv.DictReader(open('07-Metadata/catalog.csv')))
+def read(path,width=3):
+ with wave.open(str(path)) as w:
+  assert (w.getnchannels(),w.getframerate(),w.getsampwidth())==(1,48000,width)
+  n=w.getnframes(); b=w.readframes(n)
+  assert len(b)==n*width
+ if width==2:return np.frombuffer(b,'<i2')/32768.
+ b=np.frombuffer(b,'u1').reshape(-1,3).astype(np.int32)
+ return ((b[:,0]<<8)+(b[:,1]<<16)+(b[:,2]<<24))/2147483648.
+calls={k:read(v/'Calls'/(r['Emotion']+'.wav'),2) for k,r in old.items()}
+src={p.stem:read(p,2) for p in (v/'Sources').glob('*.wav')}
+final={(e,i):read(f/e/f'{e}-{i:02d}.wav') for e in em for i in (1,2,3)}
+db=lambda x:20*np.log10(np.maximum(1e-10,x))
+pk=lambda x:np.abs(x).max()
+rms=lambda x:np.sqrt(np.mean(x*x))
+import re,subprocess,concurrent.futures as cf
+def meter(path):
+ out=subprocess.run(['ffmpeg','-hide_banner','-nostats','-i',str(path),'-filter:a','ebur128=peak=true:framelog=verbose','-f','null','-'],capture_output=True,text=True,check=True).stderr
+ return (float(re.findall(r'I:\\s+(-?[.\\d]+) LUFS',out)[-1]),float(re.findall(r'Peak:\\s+(-?[.\\d]+) dBFS',out)[-1]))
+with cf.ThreadPoolExecutor(4) as pool:
+ l=dict(zip(old,pool.map(meter,[v/'Calls'/(r['Emotion']+'.wav') for r in ind])))
+ m=dict(zip(final,pool.map(meter,[r['file'] for r in rows])))
+print('emotion V1(lufs,TP), takes -01/-02/-03')
+for e in em:print(e,l.get(e),*[m[e,i] for i in (1,2,3)])
+for a in [l,m]:
+ print('range',min(a.values()),max(a.values()),'median',np.median(list(a.values()),axis=0),'TPmax',max(t for b,t in a.values()),'over -1',sum(t>-1 for b,t in a.values()))
+print('groups>3 LU',[(k,round(np.ptp([m[k,i][0] for i in (1,2,3)]),2)) for k in em if np.ptp([m[k,i][0] for i in (1,2,3)])>3])
+print('V1 alarmed',l['Alarmed'])
+
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 9590ms:
+emotion V1(lufs,TP), takes -01/-02/-03
+Affectionate (-20.9, -8.2) (-14.9, -1.5) (-16.5, -1.5) (-18.4, -1.5)
+Content (-22.3, -11.0) (-15.3, -1.7) (-15.5, -1.7) (-16.5, -1.7)
+Greeting None (-14.0, -1.3) (-15.1, -1.3) (-15.5, -1.3)
+Questioning (-18.3, -5.8) (-15.5, -1.2) (-16.7, -1.2) (-14.7, -1.2)
+Conversational None (-15.4, -1.5) (-17.4, -1.4) (-16.1, -1.5)
+Agreeing (-19.5, -6.4) (-16.5, -1.6) (-16.3, -1.6) (-17.6, -1.6)
+Disagreeing None (-18.1, -1.4) (-17.7, -1.4) (-17.1, -1.4)
+Confused None (-13.9, -1.3) (-13.3, -1.3) (-15.3, -1.3)
+Amused None (-13.8, -1.1) (-12.5, -1.1) (-17.1, -1.1)
+Laughing None (-14.7, -0.9) (-15.4, -0.9) (-16.5, -0.9)
+Excited (-16.8, -5.3) (-13.9, -0.9) (-16.1, -0.9) (-16.7, -0.9)
+Surprised None (-12.2, -0.9) (-14.0, -0.9) (-13.0, -0.9)
+Annoyed (-16.5, -4.3) (-18.8, -1.2) (-18.0, -1.2) (-16.6, -1.2)
+Frustrated None (-15.9, -1.0) (-15.6, -1.0) (-15.4, -1.0)
+Warning (-18.0, -5.6) (-16.9, -0.9) (-17.1, -0.9) (-16.9, -0.9)
+Angry (-14.2, -3.6) (-13.4, -0.9) (-13.6, -0.9) (-14.7, -0.9)
+Battle-cry None (-13.6, -0.9) (-17.0, -0.9) (-16.4, -0.9)
+Triumphant (-15.3, -4.9) (-13.4, -0.9) (-15.2, -0.9) (-13.8, -0.9)
+Hurt (-18.7, -7.3) (-13.7, -1.3) (-15.6, -1.3) (-16.1, -1.3)
+Sad None (-14.1, -1.6) (-15.7, -1.6) (-14.9, -1.6)
+Grieving (-18.8, -5.0) (-14.2, -1.5) (-15.0, -1.5) (-15.4, -1.5)
+Scared None (-12.9, -1.1) (-14.4, -1.1) (-14.0, -1.1)
+Exhausted None (-17.0, -1.8) (-17.8, -1.8) (-17.2, -1.8)
+range (-22.3, -11.0) (-14.2, -3.6) median [-18.15  -5.6 ] TPmax -3.6 over -1 0
+range (-18.8, -1.2) (-12.2, -0.9) median [-15.5  -1.2] TPmax -0.9 over -1 21
+groups>3 LU [('Affectionate', 3.5), ('Amused', 4.6), ('Battle-cry', 3.4)]
+V1 alarmed (-15.3, -5.6)
+
+exec
+/bin/bash -lc "OPENBLAS_NUM_THREADS=1 python3 -B - <<'PY'
+import ast, json,csv,wave,hashlib,math
+import numpy as np
+from scipy.signal import welch, resample_poly
+from pathlib import Path as P
+v=P(\"00-Existing-V1/Wookiee-Sounds\")
+f=P(\"04-Final-Vocalizations\")
+s=P(\"06-Scripts/build_library.py\").read_text()
+em=ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and n.targets[0].id=='EMOTIONS'))
+ind=list(csv.DictReader((v/\"Index.csv\").open()))
+old={r['Emotion'][3:]:r for r in ind}
+rows=json.load(open('07-Metadata/catalog.json'))
+csvs=list(csv.DictReader(open('07-Metadata/catalog.csv')))
+def read(path,width=3):
+ with wave.open(str(path)) as w:
+  assert (w.getnchannels(),w.getframerate(),w.getsampwidth())==(1,48000,width)
+  n=w.getnframes(); b=w.readframes(n)
+  assert len(b)==n*width
+ if width==2:return np.frombuffer(b,'<i2')/32768.
+ b=np.frombuffer(b,'u1').reshape(-1,3).astype(np.int32)
+ return ((b[:,0]<<8)+(b[:,1]<<16)+(b[:,2]<<24))/2147483648.
+calls={k:read(v/'Calls'/(r['Emotion']+'.wav'),2) for k,r in old.items()}
+src={p.stem:read(p,2) for p in (v/'Sources').glob('*.wav')}
+final={(e,i):read(f/e/f'{e}-{i:02d}.wav') for e in em for i in (1,2,3)}
+db=lambda x:20*np.log10(np.maximum(1e-10,x))
+pk=lambda x:np.abs(x).max()
+rms=lambda x:np.sqrt(np.mean(x*x))
+for k in ['Grieving','Conversational','Battle-cry','Questioning','Greeting','Agreeing']:
+ names,p,d,amp=em[k]; p+=1
+ print(k,round(d*1.35,3),[(name,round(len(src[name])*(.3+.7/2**(semi/12))/48000,3)) for name,semi in zip(names,[p,p+1,p-1])])
+for p in [4,-4]:print(p,-12*math.log2(.3+.7/2**(p/12)))
+print('v1 xfade median', np.median([float(r['Crossfade center (s)'])/float(r['Duration (s)']) for r in ind]))
+print('labels with no bear', [k for k,(n,*_) in em.items() if not any(x.startswith('Bear') for x in n)])
+print('centroid and energy from matched 11')
+for group in [calls,{k:final[k,2] for k in old if k in em}]:
+ ps=[]
+ for k in old.keys()&em.keys():
+  x=group[k]
+  freq,p=welch(x,48000,nperseg=4096)
+  ps.append([p[(freq>=65)&(freq<250)].sum()/p.sum()*100,p[(freq<250)].sum()/p.sum()*100,p[(freq<120)].sum()/p.sum()*100,sum(freq*p)/p.sum(),len(x)/48000])
+ print(np.median(ps,axis=0))
+
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 1185ms:
+Grieving 5.4 [('Walrus-groan', 2.627), ('Walrus-keen', 3.062), ('Bear-cub', 3.983)]
+Conversational 4.59 [('Bear', 2.49), ('Seal', 2.623), ('Sea-lion', 2.594)]
+Battle-cry 4.32 [('Lion', 2.355), ('Tiger', 3.092), ('Bear', 2.392)]
+Questioning 2.7 [('Bear', 2.213), ('Sea-lion', 2.13), ('Seal', 2.522)]
+Greeting 2.16 [('Bear', 2.392), ('Sea-lion', 2.3), ('Bear-cub', 3.37)]
+Agreeing 2.43 [('Walrus-groan', 2.417), ('Bear', 2.49), ('Seal', 2.964)]
+4 2.700094241240744
+-4 -2.893950959062658
+v1 xfade median 0.47511904761904766
+labels with no bear ['Laughing', 'Surprised', 'Triumphant', 'Hurt', 'Sad', 'Scared']
+centroid and energy from matched 11
+[ 27.79120689  31.78845934   9.3491562  431.61381303   2.86      ]
+[ 26.35712962  26.50779564   2.03102484 459.92026432   2.2       ]
+
+codex
+The measurements point to two priorities for listening. The script mirrors short source audio in 27 takes, and `Questioning-03` and `Conversational-03` cut into pauses while the first phrase is still strong. I’ll include timestamps, proposed fixes, and QC checks that distinguish measured issues from possible audible artifacts.
+exec
+/bin/bash -lc 'sha256sum 06-Scripts/build_library.py; ls -la; ls 07-Metadata/; cat README.md; head -10 codex-review.log' in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 0ms:
+f9b36987555aa4eeff6d04da05a3a0fd5b144816c43fea7177dc79ae2b33e5fa  06-Scripts/build_library.py
+total 84
+drwxrws--- 1 root root   300 Dec 29 05:51 .
+drwxrws--- 1 root root    64 Dec 29 05:50 ..
+drwxrws--- 1 root root    28 Dec 29 05:50 00-Existing-V1
+drwxrws--- 1 root root    22 Dec 29 05:51 01-References
+drwxrws--- 1 root root    94 Dec 29 05:51 02-Raw-Animals
+drwxrws--- 1 root root   316 Dec 29 05:51 03-Processed-Sources
+drwxrws--- 1 root root   376 Dec 29 05:51 04-Final-Vocalizations
+drwxrws--- 1 root root    96 Dec 29 05:51 05-Previews
+drwxrws--- 1 root root    32 Dec 29 05:51 06-Scripts
+drwxrws--- 1 root root    46 Dec 29 05:51 07-Metadata
+-rw-rw---- 1 root root   817 Dec 29 05:51 README.md
+-rw-rw---- 1 root root 55380 Dec 29 05:53 codex-review.log
+-rw-rw---- 1 root root 23456 Dec 29 05:52 index.html
+catalog.csv
+catalog.json
+# Full Treehouse Wookiee Sounds
+
+69 finals: 23 emotions x3, 48kHz 24-bit WAV. V1 preserved in 00-Existing-V1. Sources: user-supplied V1 AI-generated animal-inspired samples (see V1 Readme: no field/movie samples) plus Wikimedia Commons bear cub/lion public-domain/CC files in 02-Raw-Animals. Method: Ben Burtt-inspired bear foundation + walrus/seal/sea-lion/badger/lion/tiger crossfades mid-phrase, pitch/formant-ish shifts, throat flutter, envelopes. Open index.html locally. Preview 05-Previews/all-emotions-preview.mp3.
+
+Limitations: Freesound downloads require login, not used; reference soundboards not copied (copyright), only acoustic targets documented. Real animal library limited to 2 Commons files + V1 generated sources; individual sources may still be recognizable in some takes. Shane ear check needed.
+Warning: -c/--config for model_reasoning_effort is deprecated. Use --effort <LEVEL>.
+Reading additional input from stdin. Close stdin to start the turn.
+OpenAI Codex v0.180.0
+--------
+workdir: /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+model: gpt-6.3-astra
+provider: openai
+approval: never
+sandbox: danger-full-access
+reasoning effort: high
+
+apply patch
+patch: completed
+/home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds/CODEX-REVIEW.md
+diff --git a/CODEX-REVIEW.md b/CODEX-REVIEW.md
+new file mode 100644
+index 0000000000000000000000000000000000000000..6cabe725d457dfd4e180c27874dfe2f1c79cc182
+--- /dev/null
++++ b/CODEX-REVIEW.md
+@@ -0,0 +1,54 @@
++# Wookiee vocal library review
++
++Model: gpt-6.3-astra (Codex, high reasoning effort)
++
++**23 emotions × 3 takes verified.** The file and catalog checks pass. Hold listening sign-off until the phrase cuts, mirrored tails and emotion contrasts below have been auditioned. This was a read-only review of the build and audio. I did not run or import the builder, change finals or perform a listening test.
++
++Reviewed `06-Scripts/build_library.py` (SHA-256 prefix `f9b36987555aa4ee`), `00-Existing-V1/Wookiee-Sounds/{Index.csv,Readme.txt}`, V1 calls and sources, the existing finals, previews and catalogs. Line numbers refer to that script.
++
++## Coverage and continuity
++
++- **Plan and disk agree.** Lines 53–77 define 23 unique labels and emit `01`, `02`, `03` for each. All 69 expected WAV paths exist, with no extra WAVs. All 69 decoded waveforms are distinct. CSV and JSON agree on all 69 rows. Paths, source names, requested pitch, frame-derived durations, rounded peaks and 16-character SHA-256 prefixes check out.
++- **V1 has 12 calls.** All durations and preview offsets match its index, including 0.50 s gaps. The build keeps 11 labels and their opening/closing pairs, adds 12 labels and omits **Alarmed**. Keep 23 by documenting V1 Alarmed as a search alias for Scared, with Surprised for a single startle. Preserve the urgent Sea-lion → Badger-snarl gesture in one Scared take. Restoring Alarmed as a separate three-take category would bring the total to 72.
++- **Source credits need clarification.** V1 describes ten AI-generated timbres. Those ten supply every recipe. Lines 45–52 also load calls, reference takes and two Commons OGGs, but lines 70–74 mix directly from the original `src` entries. Neither Commons stem, the calls, the references nor the processed WAV exports feed the finals. Distinguish available assets from used assets in the root README. Resolve the bear file's open license note in `02-Raw-Animals/manifest.md` before distributing or using it.
++
++## Priority listening checks and proposed fixes
++
++| Priority | Finding | What to check or change in a future build |
++|---|---|---|
++| High | Lines 73–75 insert 180 ms of silence before releasing the first phrase. The final 10 ms before the cut measure −14.7 dBFS RMS in **Questioning-03 at 2.700 s** and −16.6 in **Conversational-03 at 4.590 s**. | Listen for a click or truncated vowel. Also check Agreeing-03 at 2.430 s and Greeting-03 at 2.160 s. Fade the first phrase over 15–40 ms into a quiet boundary. Give the reply its own vocal foundation and envelope. |
++| High | Lines 27–30 mirror short material. Comparing post-pitch lengths with requested frames predicts padding in **27/69** takes, including 19 long takes. In 25 takes some mirrored audio falls under nonzero mix weights. | Check Grieving-03 at 2.63 s and 3.98 s, Conversational-03 around 2.49–2.62 s and Battle-cry-03 around 2.36–2.39 s for reversed attacks and repeated breaths. Shorten the phrase, choose a longer region or join two different voiced gestures at a breath. |
++| High | V1 specifies a continuous bear-like voice. At line 71 the third source plays under the crossfade. Only 8/23 recipes put Bear or Bear-cub there. Six use neither anywhere. | Compare Hurt, Sad, Scared, Surprised, Laughing and Triumphant against V1 at matched loudness. If the speaker changes mid-call, keep a consistent low voiced layer through both textures. Avoid doubling the same aligned waveform. |
++| Medium | Lines 21–26 resample twice. The effective shift is approximately `−12 log2(0.3 + 0.7 / 2^(p/12))`. A requested +4 gives +2.70 semitones, −4 gives −2.89. Duration and resonances move together. | Check for dulled attacks, aliasing and changes in apparent speaker size. Use band-limited rate conversion and independent time stretching if exact pitch is needed. Record requested and effective shifts per layer. |
++
++## Acoustic targets
++
++Use V1 as a starting point for auditions. These are proposed mix targets. Measurements use whole clips, FFmpeg `ebur128=peak=true` and Welch power spectra with 4,096-sample windows at 48 kHz.
++
++- **Body and articulation.** Across the 11 shared labels, median power below 120 Hz falls from 9.35% in V1 to 2.03% in take 02. Compare low voiced passages around 80–250 Hz and keep 1–3 kHz chatter brief. Check the 65 Hz high-pass and source choice before boosting bass. Preserve weight through the transition without a doubled voice or mid-phrase dip.
++- **Timing.** Shared calls have median lengths of 2.86 s in V1 and 2.20 s in take 02. V1 changes texture at 33–62% of the call. Lines 69–71 always center a 450 ms fade at 53/61/69% of phrase one. Start Grieving near 33%, Angry 36%, Questioning 45% and Excited 62%. Scale the fade to the syllable, especially on the 864 ms Surprised-01.
++- **Movement.** Replace the fixed 60 ms attack and 300 ms release with 10–30 ms attacks for shocks and 80–150 ms swells for softer calls. Lines 34–35 and 75 apply 11/13/15 Hz amplitude modulation by take. Try short, irregular bursts on voiced peaks, with quiet breaths left unmodulated. Listen for a regular buzz.
++- **Dynamics.** V1 Content and Angry differ by 8.1 LU. Their current 02 takes differ by 1.9 LU. Start near −22 to −19 LUFS for quiet calls, −19 to −16 for dialogue and −16 to −14 for forceful calls. Set gain by ear with a proposed ceiling of −1 dBTP. Peak normalization alone gives less than 1 dB of peak separation across the library.
++
++## Performance direction for all 23 labels
++
++Use 01 for a short reaction, 02 for the clearest reading and 03 for a developed gesture. Change rhythm, pitch direction or breath placement independently of length. Amused and Excited currently share the same three sources in the same order.
++
++| Group | Distinguishing gestures |
++|---|---|
++| Warmth | **Affectionate** rises gently then settles into a soft coo. **Content** sustains a low, even rumble. **Exhausted** loses air and pitch in two stages. |
++| Dialogue | **Greeting** opens brightly and resolves down. **Questioning** rises on the final vowel. **Conversational** alternates unequal syllables. **Confused** stalls and restarts with a smaller rise. |
++| Replies | **Agreeing** gives two descending nods. **Disagreeing** interrupts with a short, rough second accent. |
++| Play | **Amused** gives one restrained chuckle. **Laughing** pulses three to five times with a breath break. **Excited** accelerates and climbs through the end. |
++| Stress | **Surprised** makes one fast leap and stops. **Scared** repeats an unstable high call over a low tremor. **Hurt** cracks sharply into a falling keen. |
++| Irritation | **Annoyed** ends in a clipped snarl. **Frustrated** retries the onset twice and vents on a longer fall. |
++| Force | **Warning** holds a low growl in reserve. **Angry** attacks immediately and breaks into rough pulses. **Battle-cry** sustains one projecting roar. **Triumphant** lifts again into an open, ringing finish. |
++| Loss | **Sad** descends in one soft walrus-like moan. **Grieving** moves early into a sustained keen, breaks for breath and returns weaker. |
++
++## QC before release
++
++- [x] Verified 69 readable 48 kHz mono 24-bit PCM WAVs, 0.864–7.2945 s, 170.27 s total. All start and end at zero. No full-scale sample clipping. V1 is 48 kHz mono 16-bit. The 24-bit exports retain the precision of the mix, while the input decode at lines 8–14 defaults to 16-bit PCM.
++- [x] Verified the 63.45 s WAV preview against the 23 take-02 files in order, within one 16-bit step, with 450 ms after each including the last. WAV and MP3 both measure −16.0 LUFS and −0.9 dBTP. The preview omits every long reply.
++- [ ] Review the 21 finals measuring −0.9 dBTP against the proposed ceiling. Check within-label spreads over 3 LU in Amused (4.6), Affectionate (3.5) and Battle-cry (3.4). Retain intentional differences and document them.
++- [ ] Audition all 69 shuffled and level-matched on headphones and a small speaker. Record guessed emotion, speaker continuity, audible animal cues, clicks, pumping and repeated tails. Retest confused pairs blind and confirm all three takes offer distinct performances at normal playback gain.
++- [ ] Before a rebuild, use a separate output directory. Importing the script starts writes at line 47. Replace shared `_tmp.wav` with isolated or in-memory decoding. Log source offsets, crossfade centers, padding and full hashes. Recheck files and both catalogs, then audition the decoded MP3 for overs and clipped transitions.
+
+codex
+The review is drafted. I’ve included listening cues for all 23 emotions and a way to keep `Alarmed` searchable without adding another category. I’ll recheck the report against the current files and catalogs before handing it over.
+exec
+/bin/bash -lc "OPENBLAS_NUM_THREADS=1 python3 -B - <<'PY'
+import ast, json,csv,wave,hashlib,math
+import numpy as np
+from scipy.signal import welch, resample_poly
+from pathlib import Path as P
+v=P(\"00-Existing-V1/Wookiee-Sounds\")
+f=P(\"04-Final-Vocalizations\")
+s=P(\"06-Scripts/build_library.py\").read_text()
+em=ast.literal_eval(next(n.value for n in ast.parse(s).body if isinstance(n,ast.Assign) and n.targets[0].id=='EMOTIONS'))
+ind=list(csv.DictReader((v/\"Index.csv\").open()))
+old={r['Emotion'][3:]:r for r in ind}
+rows=json.load(open('07-Metadata/catalog.json'))
+csvs=list(csv.DictReader(open('07-Metadata/catalog.csv')))
+def read(path,width=3):
+ with wave.open(str(path)) as w:
+  assert (w.getnchannels(),w.getframerate(),w.getsampwidth())==(1,48000,width)
+  n=w.getnframes(); b=w.readframes(n)
+  assert len(b)==n*width
+ if width==2:return np.frombuffer(b,'<i2')/32768.
+ b=np.frombuffer(b,'u1').reshape(-1,3).astype(np.int32)
+ return ((b[:,0]<<8)+(b[:,1]<<16)+(b[:,2]<<24))/2147483648.
+calls={k:read(v/'Calls'/(r['Emotion']+'.wav'),2) for k,r in old.items()}
+src={p.stem:read(p,2) for p in (v/'Sources').glob('*.wav')}
+final={(e,i):read(f/e/f'{e}-{i:02d}.wav') for e in em for i in (1,2,3)}
+db=lambda x:20*np.log10(np.maximum(1e-10,x))
+pk=lambda x:np.abs(x).max()
+rms=lambda x:np.sqrt(np.mean(x*x))
+import re
+doc=P('CODEX-REVIEW.md').read_text()
+labels=re.findall(r'\\*\\*(["'^*]+)'"\\*\\*',doc.split('## Performance direction')[1].split('## QC')[0])
+assert len(labels)==23 and set(labels)==set(em)
+print('labels pass',len(labels),'words',len(doc.split()))
+assert hashlib.sha256(s.encode()).hexdigest()[:16]=='f9b36987555aa4ee'
+print('v1 only',old.keys()-em.keys(),'new only',em.keys()-old.keys())
+print('mismatches',[(e,r) for e,r in old.items() if e in em and em[e][0][:2]"'!=[r['"'Opening texture'],r['Closing texture']]])
+print('underlay Bear',[(k,n[2]) for k,(n,*_) in em.items() if n[2].startswith('Bear')])
+print('Bear any',sum(any(x.startswith(\"Bear\") for x in n) for n,*_ in em.values()))
+t=0
+for k,r in old.items():
+ d=len(calls[k])/48000
+ assert d==float(r['Duration (s)']) and abs(float(r['Preview start (s)'])-t)<.001
+ t+=d+.5
+ pass
+print(len(em),len(final),len(rows),len(csvs),len(list(f.rglob(\"*.wav\"))))
+assert len(rows)==len(csvs)==len(final)==69 and set(P(r['file']) for r in rows)==set(f.rglob('*.wav'))
+h=set(); ph=set(); pads=[]; audible=[]; durations=[]
+for ((k,i),x),r,c in zip(final.items(),rows,csvs):
+ assert {a:str(b) for a,b in r.items()}==c
+ path=f/k/f'{k}-{i:02d}.wav'
+ hs=hashlib.sha256(path.read_bytes()).hexdigest();h.add(hs); ph.add(hashlib.sha256(x.tobytes()).hexdigest())
+ names,p0,d0,amp=em[k];p=p0+[-1.2,0,1][i-1];d=d0*[.72,1,1.35][i-1];n=int(d*48000)
+ assert r['emotion']==k and r['variation']==i and str(path)==r['file'] and r['sha256']==hs[:16] and r['duration']==round(len(x)/48000,2) and r['sources']=='+'.join(names) and r['pitch_semitones']==p and r['peak_dbfs']==round(db(pk(x)),1)
+ extra= i==3 and k in ('Conversational','Greeting','Questioning','Agreeing')
+ assert len(x)==n+(int(.18*48000)+int(d*.55*48000) if extra else 0)
+ durations.append(len(x)/48000)
+ if extra: pass
+ for j,(name,semi,needed) in enumerate(zip(names+([names[1]] if extra else []),[p,p+1,p-1,p+2],[n]*3+[int(d*.55*48000)])):
+  avail=int(len(src[name])*(.3+.7/2**(semi/12))) if abs(semi)>=.01 else len(src[name])
+  if needed>avail:
+   item=(round((needed-avail)/48000,3),k,i,j,name,round(avail/48000,3))
+   pads.append(item)
+   if j or avail<int((.45+.08*i)*n)+10800: audible.append(item)
+print('OK',len(h),len(ph),min(durations),max(durations),sum(durations))
+for a in (pads,audible):
+ print('pads',len(a),len(set(z[1:3] for z in a)),[len(set(z[1:3] for z in a if z[2]==i)) for i in [1,2,3]],sorted(a,reverse=True)[:6])
+prev=read(P(\"05-Previews/all-emotions-preview.wav\"))
+exp=np.concatenate([np.r_[final[(k,2)],np.zeros(21600)] for k in em]);print('prev',len(prev)/48000,pk(prev-exp),len(np.unique(prev)),np.count_nonzero((prev*2**23).astype(int)%256))
+
+PY" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 2936ms:
+labels pass 23 words 1359
+v1 only {'Alarmed'} new only {'Laughing', 'Exhausted', 'Amused', 'Disagreeing', 'Surprised', 'Greeting', 'Sad', 'Frustrated', 'Conversational', 'Battle-cry', 'Scared', 'Confused'}
+mismatches []
+underlay Bear [('Content', 'Bear'), ('Greeting', 'Bear-cub'), ('Confused', 'Bear-cub'), ('Amused', 'Bear-cub'), ('Excited', 'Bear-cub'), ('Angry', 'Bear'), ('Battle-cry', 'Bear'), ('Grieving', 'Bear-cub')]
+Bear any 17
+23 69 69 69 69
+OK 69 69 0.864 7.2945 170.2709375
+pads 60 27 [0, 8, 19] [(2.773, 'Grieving', 3, 0, 'Walrus-groan', 2.627), (2.338, 'Grieving', 3, 1, 'Walrus-keen', 3.062), (2.1, 'Conversational', 3, 0, 'Bear', 2.49), (1.996, 'Conversational', 3, 2, 'Sea-lion', 2.594), (1.967, 'Conversational', 3, 1, 'Seal', 2.623), (1.965, 'Battle-cry', 3, 0, 'Lion', 2.355)]
+pads 44 25 [0, 8, 17] [(2.773, 'Grieving', 3, 0, 'Walrus-groan', 2.627), (2.338, 'Grieving', 3, 1, 'Walrus-keen', 3.062), (2.1, 'Conversational', 3, 0, 'Bear', 2.49), (1.996, 'Conversational', 3, 2, 'Sea-lion', 2.594), (1.967, 'Conversational', 3, 1, 'Seal', 2.623), (1.965, 'Battle-cry', 3, 0, 'Lion', 2.355)]
+prev 63.45 3.0517578125e-05 45856 1243321
+
+exec
+/bin/bash -lc "sed -i 's/insert 180 ms of silence before releasing the first phrase/append 180 ms of silence without fading out the first phrase/;s/Importing the script starts writes at line 47/Importing the script can write files as early as line 47/' CODEX-REVIEW.md; head -5 CODEX-REVIEW.md; grep '180 ms' CODEX-REVIEW.md; ls -lh CODEX-REVIEW.md" in /home/hatch/workspace/lucasfan/full-treehouse/wookiee-sounds
+ succeeded in 0ms:
+# Wookiee vocal library review
+
+Model: gpt-6.3-astra (Codex, high reasoning effort)
+
+**23 emotions × 3 takes verified.** The file and catalog checks pass. Hold listening sign-off until the phrase cuts, mirrored tails and emotion contrasts below have been auditioned. This was a read-only review of the build and audio. I did not run or import the builder, change finals or perform a listening test.
+| High | Lines 73–75 append 180 ms of silence without fading out the first phrase. The final 10 ms before the cut measure −14.7 dBFS RMS in **Questioning-03 at 2.700 s** and −16.6 in **Conversational-03 at 4.590 s**. | Listen for a click or truncated vowel. Also check Agreeing-03 at 2.430 s and Greeting-03 at 2.160 s. Fade the first phrase over 15–40 ms into a quiet boundary. Give the reply its own vocal foundation and envelope. |
+-rw-rw---- 1 root root 8.3K Dec 29 05:54 CODEX-REVIEW.md
+
+codex
+Created [CODEX-REVIEW.md](./CODEX-REVIEW.md) with the model line, acoustic targets, emotion mapping recommendations, artifact risks and QC checklist.
+
+**Verified 23 emotions × 3 takes = 69 distinct WAVs.** Both catalogs match the files.
+
+Key findings include the missing V1 `Alarmed` label, inconsistent bear-vocal foundations, mirrored audio in 27 takes and potential clicks at phrase boundaries.
+
+Listening approval remains pending. No finals or build scripts were modified.
+tokens used
+34,915
+Created [CODEX-REVIEW.md](./CODEX-REVIEW.md) with the model line, acoustic targets, emotion mapping recommendations, artifact risks and QC checklist.
+
+**Verified 23 emotions × 3 takes = 69 distinct WAVs.** Both catalogs match the files.
+
+Key findings include the missing V1 `Alarmed` label, inconsistent bear-vocal foundations, mirrored audio in 27 takes and potential clicks at phrase boundaries.
+
+Listening approval remains pending. No finals or build scripts were modified.
