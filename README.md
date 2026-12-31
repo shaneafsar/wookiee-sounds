@@ -1,5 +1,7 @@
 # Full Treehouse Wookiee Sounds
 
+**[▶ Watch Full Treehouse on YouTube](https://youtu.be/yOY2QUkqg4Q)** ([Short](https://www.youtube.com/shorts/fu4fL3B6GCw))
+
 69 finals: 23 emotions x3, 48kHz 24-bit WAV. V1 preserved in 00-Existing-V1. Sources: user-supplied V1 AI-generated animal-inspired samples (see V1 Readme: no field/movie samples) plus Wikimedia Commons bear cub/lion public-domain/CC files in 02-Raw-Animals. Method: Ben Burtt-inspired bear foundation + walrus/seal/sea-lion/badger/lion/tiger crossfades mid-phrase, pitch/formant-ish shifts, throat flutter, envelopes. Open index.html locally. Preview 05-Previews/all-emotions-preview.mp3.
 
 Limitations: Freesound downloads require login, not used; reference soundboards not copied (copyright), only acoustic targets documented. Real animal library limited to 2 Commons files + V1 generated sources; individual sources may still be recognizable in some takes. Shane ear check needed.
